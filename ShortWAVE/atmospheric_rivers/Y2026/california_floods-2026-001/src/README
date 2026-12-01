@@ -1,0 +1,1 @@
+This rendition hardcodes the starting time index for accumulating precipitation in the YAML file for WxMap. Please be sure to update it if a new start time is desired. Also, tpw.py is also hardcoded with the forecast start time being used in the animation. See the YAML file for stream setting since the forecast start time is also hardecoded in the URI specification.
