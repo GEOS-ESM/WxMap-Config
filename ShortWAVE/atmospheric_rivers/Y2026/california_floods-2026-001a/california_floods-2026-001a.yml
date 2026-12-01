@@ -1,0 +1,248 @@
+stream:
+
+  GEOSANA: &geosana
+
+    long_name: GEOS ANA
+    description: GEOS Analysis
+    type: analysis
+  # uri: /discover/nobackup/projects/gmao/yotc/pub/fp/opendap/assim/$collection
+  # uri: /discover/nobackup/projects/gmao/yotc/pub/fp/opendap/seamless/$collection.latest
+    uri: /discover/nobackup/projects/gmao/yotc/pub/fp/opendap/seamless/$collection/$collection.20261201_00 
+    institution: NASA - Global Modeling and Assimilation Office (GMAO)
+    logos: [nasa-logo-ul, gmao-logo-ur]
+
+  SPECIAL:
+    <<: *geosana
+    uri: $collection
+
+  GEOSCAM: &geoscam
+
+    long_name: GEOS-CAM Replay
+    description: GEOS-CAM Replay
+    type: analysis
+    uri: /discover/nobackup/projects/gmao/osse2/HWT/CONUS02KM/Feature-c2160_L137/holding/$collection/%Y%m/Feature-c2160_L137.$collection.%Y%m%d_%H%Mz.nc4
+    institution: NASA - Global Modeling and Assimilation Office (GMAO)
+    logos: [nasa-logo-ul, gmao-logo-ur]
+
+theme:
+
+  plot:
+
+    ivt: &IVT
+      long_name: Water Vapor Flux
+      levels: [0]
+      layers: [qvmag, qvcont, qvvect, slp, hilo]
+      title: 'Integrated Water Vapor Transport (IVT) and SLP (hPa)'
+      qvvect:
+        uexpr: _uflxqv
+        vexpr: maskout(_vflxqv,mag(_uflxqv,_vflxqv)-200)
+        arrscl: 0.25 500
+        arrpos: '--auto'
+      slp:
+        clab: 'off'
+        ccolor: 255 255 255
+      hilo:
+        expr: maskout(smth9(smth9(_slp/100)),lat-20)
+        color: 255 255 255
+        hmark: 'off'
+      hhilo:
+        expr: maskout(maskout(smth9(smth9(_slp/100)),lat-30),-lat+50)
+        color: 255 255 255
+        lmark: 'off'
+      map:
+        layers: [shaderelief-gray]
+
+    tprcp:
+      long_name: Total Accumulated Precip
+      levels: [0]
+      layers: [tprecip]
+      title: 'Total Accumulated Precipitation (mm)'
+      map:
+        layers: [shaderelief-gray]
+
+    basemap:
+      long_name: TPW
+      levels: [0]
+      layers: [tpw]
+      title: 'TPW [kg m-2]'
+      map:
+        layers: [shaderelief-basemap]
+      tpw:
+        expr: maskout(_tqv,_tqv-1000)
+
+  layer:
+
+    tprecip:
+      gxout: shaded
+      expr: _tprcp
+      csmooth: 'on'
+      cbar: Precip
+      cbunits: "Accum Precip [mm]"
+      nsub: 1
+      scale:
+      skip: 1 
+      clevs: 1.5 3 6 12 18 24 30 45 60 75 150 225 300 450 600
+      alpha: 
+        - 0.000 0.000 0.000
+        - 0.062 1.000 1.000
+        - 1.000 1.000 1.000
+
+    qvcont:
+      gxout: contour
+  #   expr: mag(_uflxqv,_vflxqv)
+      ccolor: 200 200 200
+      cthick: 6 
+      clevs: 200 250 300 400 500 600 700 800 1000 1200 1400 1600
+      clab: 'off'
+
+    qvmag:
+      gxout: shaded
+      expr: mag(_uflxqv,_vflxqv)
+      cbar: IVT
+    # cbunits: 'IVT [kg m`a-1`n s`a-1`n]'
+      cbunits:
+      clevs: 200 250 300 400 500 600 700 800 1000 1200 1400 1600
+      nsub: 1
+      skip: 1
+      alpha:
+        - 0.000 0.000 0.000
+        - 0.091 1.000 1.000
+        - 1.000 1.000 1.000
+
+    qvvect:
+      gxout: vector
+      uexpr: _uflxqv
+      vexpr: maskout(_vflxqv,mag(_uflxqv,_vflxqv)-80)
+      ccolor: 0 0 0
+      cthick: 3 
+      arrscl: 0.4 400
+      arrfill: 1
+      arrowhead: 0.06
+
+    slp:
+      gxout: contour
+      expr: _slp / 100
+      cint: 4
+      clab: masked
+      cthick: 4
+      ccolor: 0 0 0
+      clsize: 0.12
+
+    hilo:
+      gxout: hilo
+      expr: smth9(smth9(_slp / 100))
+
+    hhilo:
+      gxout: hilo
+      expr: smth9(smth9(_slp / 100))
+
+field:
+
+  GEOSANA:
+
+    _tqv:
+      long_name: Total Precipitable Water Vapor
+      units: kg m-2
+      expression: tqv.tavg1_2d_slv_Nx(td=-1)
+
+    _tprcp:
+      long_name: Storm Total Precipitation
+      units: mm
+      expression: sum(prectot.tavg1_2d_flx_Nx,t=78624,td=-1)*60*60
+
+    _slp:
+      long_name: Sea Level Pressure
+      units: Pa
+      expression: slp.tavg1_2d_slv_Nx
+
+    _uflxqv:
+      long_name: Eastward Flux of Atmospheric Water Vapor
+      units: kg m-1 s-1
+      expression: vint(ps.inst3_3d_asm_Np/100, u.inst3_3d_asm_Np*qv.inst3_3d_asm_Np, 200)
+
+    _vflxqv:
+      long_name: Northward Flux of Atmospheric Water Vapor
+      units: kg m-1 s-1
+      expression: vint(ps.inst3_3d_asm_Np/100, v.inst3_3d_asm_Np*qv.inst3_3d_asm_Np, 200)
+
+
+map:
+
+  standard:
+    layers: [coastlines, states, political]
+
+  clearmap:
+    land_color: 0 0 0 0
+    water_color: 0 0 0 0
+    layers: [standard, water, land]
+
+  shaderelief-gray: &defaultmap
+    line_color: 255 255 255
+    line_width: 2
+    water_color: 0 0 0 0
+    land_color: 0 0 0 0
+    grayscale: 1
+    layers: [clearmap, shaderelief, lsmask]
+
+  shaderelief-basemap:
+    <<: *defaultmap
+    water_color: 0 0 0
+
+region:
+
+  pacific-wide:
+
+    long_name: Pacific
+    lon: 140 250
+    lat: 10 65
+    mpdset: hires
+    mproj: scaled
+    frame: 'off'
+
+annotate:
+
+  xlabel:
+    string: $tm_string
+    color: 255 255 255
+    size: 0.16 0.17
+    position: 'c'
+    margin: -0.4
+    font: fixed
+
+attribute:
+
+  colorbar:
+
+    IVT:
+
+      - 255 255 255
+      - 255 255 3
+      - 255 224 3
+      - 255 192 2
+      - 255 163 2
+      - 255 118 1
+      - 255 70 1
+      - 255 26 1
+      - 232 0 18
+      - 175 0 51
+      - 122 0 88
+      - 77 2 125
+
+    Precip:
+        - 255 255 255
+        - 127 255   0 
+        -   0 205   0
+        -   0 139   0
+        -  16  78 139
+        -  30 144 255
+        -   0 178 238
+        -   0 238 238
+        - 137 104 205
+        - 145  44 238
+        - 139   0 139
+        - 139   0   0
+        - 205   0   0
+        - 238  64   0
+        - 255 127   0
+        - 205 133   0
+        - 255 215   0

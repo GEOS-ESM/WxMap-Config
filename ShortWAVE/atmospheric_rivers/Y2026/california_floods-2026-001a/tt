@@ -1,0 +1,48 @@
+    qvcont:
+      gxout: contour
+  #   expr: mag(_uflxqv,_vflxqv)
+      ccolor: 200 200 200
+      cthick: 6 
+      clevs: 200 250 300 400 500 600 700 800 1000 1200 1400 1600
+      clab: 'off'
+
+    qvmag:
+      gxout: shaded
+      expr: mag(_uflxqv,_vflxqv)
+      cbar: IVT
+    # cbunits: 'IVT [kg m`a-1`n s`a-1`n]'
+      cbunits:
+      clevs: 200 250 300 400 500 600 700 800 1000 1200 1400 1600
+      nsub: 1
+      skip: 1
+      alpha:
+        - 0.000 0.000 0.000
+        - 0.091 1.000 1.000
+        - 1.000 1.000 1.000
+
+    qvvect:
+      gxout: vector
+      uexpr: _uflxqv
+      vexpr: maskout(_vflxqv,mag(_uflxqv,_vflxqv)-80)
+      ccolor: 0 0 0
+      cthick: 3 
+      arrscl: 0.4 400
+      arrfill: 1
+      arrowhead: 0.06
+
+    slp:
+      gxout: contour
+      expr: _slp / 100
+      cint: 4
+      clab: masked
+      cthick: 4
+      ccolor: 0 0 0
+      clsize: 0.12
+
+    hilo:
+      gxout: hilo
+      expr: smth9(smth9(_slp / 100))
+
+    hhilo:
+      gxout: hilo
+      expr: smth9(smth9(_slp / 100))
