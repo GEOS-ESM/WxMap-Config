@@ -1,0 +1,27 @@
+lowres:
+
+  ntask: 24
+  configs: [/discover/nobackup/jardizzo/software/GEOS-ESM/WxMap-Config/ShortWAVE/tropical_cyclones/Y2026/champi_tc-2026-001]
+  stream: CONUS2KM
+  start_dt: P0D
+  end_dt: P13D
+  t_deltat: PT1H
+  options: --fullframe --lights_off --no_title --no_label --no_logo --geometry 4096x2048
+  oname: /discover/nobackup/jardizzo/ShortWAVE/tropical_cyclones/Y2026/champi_tc-2026-001/dev/champi_tc-2026-001.nasa.gmao.geos-cam.replay.aod.base.4096x2048.%Y%m%dT%H%M00.png
+  levels: [0]
+  fields: [aod]
+  regions: [typhoon]
+
+highres:
+
+  ntask: 24
+  configs: [/discover/nobackup/jardizzo/software/GEOS-ESM/WxMap-Config/ShortWAVE/tropical_cyclones/Y2026/champi_tc-2026-001]
+  stream: CONUS2KM
+  start_dt: P0D
+  end_dt: P13D
+  t_deltat: PT1H
+  options: --fullframe --lights_off --no_title --no_label --no_logo --geometry 7680x3840
+  oname: /discover/nobackup/jardizzo/ShortWAVE/tropical_cyclones/Y2026/champi_tc-2026-001/dev/champi_tc-2026-001.nasa.gmao.geos-cam.replay.aod.base.7680x3840.%Y%m%dT%H%M00.png
+  levels: [0]
+  fields: [aod]
+  regions: [typhoon]
