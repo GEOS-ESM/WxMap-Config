@@ -1,0 +1,843 @@
+theme:
+  attribute:
+
+    h250_attr:
+    - {$region: africa, cint: 82, cmax: 10988.0, cmin: 10332.0, scale: log_scale}
+    - {$region: alaska, cint: 106, cmax: 10494.0, cmin: 9646.0}
+    - {$region: atlantic, cint: 159, cmax: 10812.0, cmin: 9540.0, scale: log_scale}
+    - {$region: australia, cint: 116, cmax: 10904.0, cmin: 9976.0, scale: log_scale}
+    - {$region: brazil, cint: 57, cmax: 10944.0, cmin: 10488.0, scale: log_scale}
+    - {$region: camer, cint: 42, cmax: 10962.0, cmin: 10626.0, scale: log_scale}
+    - {$region: carib, cint: 26, cmax: 10972.0, cmin: 10764.0, scale: log_scale}
+    - {$region: conus, cint: 118, cmax: 10856.0, cmin: 9912.0, scale: log_scale}
+    - {$region: eastasia, cint: 149, cmax: 10877.0, cmin: 9685.0, scale: log_scale}
+    - {$region: ensoext, cint: 56, cmax: 11032.0, cmin: 10584.0, scale: log_scale}
+    - {$region: enso, cint: 51, cmax: 10965.0, cmin: 10557.0, scale: log_scale}
+    - {$region: europe, cint: 144, cmax: 10944.0, cmin: 9792.0}
+    - {$region: global, cint: 189, cmax: 10962.0, cmin: 9450.0}
+    - {$region: greenland, cint: 99, cmax: 10395.0, cmin: 9603.0}
+    - {$region: hawaii, cint: 39, cmax: 10959.0, cmin: 10647.0, scale: log_scale}
+    - {$region: indian, cint: 161, cmax: 10948.0, cmin: 9660.0, scale: log_scale}
+    - {$region: india, cint: 68, cmax: 11016.0, cmin: 10472.0, scale: log_scale}
+    - {$region: indonesia, cint: 8, cmax: 11008.0, cmin: 10944.0}
+    - {$region: midatl, cint: 84, cmax: 10920.0, cmin: 10248.0}
+    - {$region: mideast, cint: 91, cmax: 11011.0, cmin: 10283.0, scale: log_scale}
+    - {$region: nam, cint: 153, cmax: 10863.0, cmin: 9639.0}
+    - {$region: nasia, cint: 124, cmax: 10912.0, cmin: 9920.0, scale: log_scale}
+    - {$region: natl, cint: 118, cmax: 10856.0, cmin: 9912.0, scale: log_scale}
+    - {$region: nepacific, cint: 131, cmax: 10873.0, cmin: 9825.0}
+    - {$region: npac, cint: 152, cmax: 10944.0, cmin: 9728.0, scale: log_scale}
+    - {$region: nps, cint: 161, cmax: 10948.0, cmin: 9660.0}
+    - {$region: ortho, cint: 183, cmax: 10797.0, cmin: 9333.0}
+    - {$region: pacific, cint: 157, cmax: 10833.0, cmin: 9577.0, scale: log_scale}
+    - {$region: sam, cint: 139, cmax: 10842.0, cmin: 9730.0, scale: log_scale}
+    - {$region: sevseas, cint: 144, cmax: 10944.0, cmin: 9792.0, scale: log_scale}
+    - {$region: siberia, cint: 136, cmax: 10744.0, cmin: 9656.0}
+    - {$region: sps, cint: 173, cmax: 10726.0, cmin: 9342.0}
+    - {$region: usa, cint: 135, cmax: 10800.0, cmin: 9720.0, scale: log_scale}
+
+    h500_attr:
+    - {$region: africa, cint: 40, cmax: 5920.0, cmin: 5560.0, scale: log_scale}
+    - {$region: alaska, cint: 64, cmax: 5696.0, cmin: 5184.0}
+    - {$region: atlantic, cint: 98, cmax: 5880.0, cmin: 5096.0, scale: log_scale}
+    - {$region: australia, cint: 66, cmax: 5808.0, cmin: 5280.0, scale: log_scale}
+    - {$region: brazil, cint: 25, cmax: 5850.0, cmin: 5650.0, scale: log_scale}
+    - {$region: camer, cint: 20, cmax: 5900.0, cmin: 5740.0, scale: log_scale}
+    - {$region: carib, cint: 12, cmax: 5904.0, cmin: 5808.0}
+    - {$region: conus, cint: 72, cmax: 5832.0, cmin: 5256.0, scale: log_scale}
+    - {$region: eastasia, cint: 81, cmax: 5832.0, cmin: 5184.0, scale: log_scale}
+    - {$region: ensoext, cint: 28, cmax: 5880.0, cmin: 5656.0, scale: log_scale}
+    - {$region: enso, cint: 28, cmax: 5880.0, cmin: 5656.0, scale: log_scale}
+    - {$region: europe, cint: 83, cmax: 5893.0, cmin: 5229.0}
+    - {$region: global, cint: 116, cmax: 5800.0, cmin: 4872.0}
+    - {$region: greenland, cint: 63, cmax: 5544.0, cmin: 5040.0}
+    - {$region: hawaii, cint: 18, cmax: 5868.0, cmin: 5724.0, scale: log_scale}
+    - {$region: indian, cint: 96, cmax: 5856.0, cmin: 5088.0, scale: log_scale}
+    - {$region: india, cint: 26, cmax: 5850.0, cmin: 5642.0, scale: log_scale}
+    - {$region: indonesia, cint: 4, cmax: 5880.0, cmin: 5852.0}
+    - {$region: midatl, cint: 49, cmax: 5880.0, cmin: 5488.0}
+    - {$region: mideast, cint: 41, cmax: 5863.0, cmin: 5535.0, scale: log_scale}
+    - {$region: nam, cint: 94, cmax: 5828.0, cmin: 5076.0}
+    - {$region: nasia, cint: 58, cmax: 5858.0, cmin: 5394.0, scale: log_scale}
+    - {$region: natl, cint: 74, cmax: 5846.0, cmin: 5254.0, scale: log_scale}
+    - {$region: nepacific, cint: 78, cmax: 5850.0, cmin: 5226.0, scale: log_scale}
+    - {$region: npac, cint: 83, cmax: 5810.0, cmin: 5146.0, scale: log_scale}
+    - {$region: nps, cint: 96, cmax: 5856.0, cmin: 5088.0}
+    - {$region: ortho, cint: 116, cmax: 5800.0, cmin: 4872.0}
+    - {$region: pacific, cint: 96, cmax: 5856.0, cmin: 5088.0, scale: log_scale}
+    - {$region: sam, cint: 81, cmax: 5832.0, cmin: 5184.0, scale: log_scale}
+    - {$region: sevseas, cint: 79, cmax: 5846.0, cmin: 5214.0, scale: log_scale}
+    - {$region: siberia, cint: 76, cmax: 5776.0, cmin: 5168.0}
+    - {$region: sps, cint: 109, cmax: 5777.0, cmin: 4905.0}
+    - {$region: usa, cint: 82, cmax: 5822.0, cmin: 5166.0, scale: log_scale}
+
+    h850_attr:
+    - {$region: africa, cint: 16, cmax: 1568.0, cmin: 1440.0}
+    - {$region: alaska, cint: 29, cmax: 1508.0, cmin: 1276.0}
+    - {$region: atlantic, cint: 51, cmax: 1581.0, cmin: 1122.0, scale: log_scale}
+    - {$region: australia, cint: 31, cmax: 1519.0, cmin: 1271.0, scale: log_scale}
+    - {$region: brazil, cint: 13, cmax: 1560.0, cmin: 1456.0}
+    - {$region: camer, cint: 14, cmax: 1596.0, cmin: 1484.0}
+    - {$region: carib, cint: 11, cmax: 1584.0, cmin: 1496.0}
+    - {$region: conus, cint: 28, cmax: 1568.0, cmin: 1344.0, scale: log_scale}
+    - {$region: eastasia, cint: 32, cmax: 1568.0, cmin: 1312.0}
+    - {$region: ensoext, cint: 26, cmax: 1560.0, cmin: 1352.0, scale: log_scale}
+    - {$region: enso, cint: 14, cmax: 1568.0, cmin: 1456.0}
+    - {$region: europe, cint: 40, cmax: 1560.0, cmin: 1240.0}
+    - {$region: global, cint: 62, cmax: 1550.0, cmin: 1054.0, scale: log_scale}
+    - {$region: greenland, cint: 27, cmax: 1431.0, cmin: 1215.0}
+    - {$region: hawaii, cint: 9, cmax: 1575.0, cmin: 1503.0}
+    - {$region: indian, cint: 52, cmax: 1508.0, cmin: 1144.0, scale: log_scale}
+    - {$region: india, cint: 26, cmax: 1560.0, cmin: 1352.0, scale: log_scale}
+    - {$region: indonesia, cint: 7, cmax: 1526.0, cmin: 1470.0}
+    - {$region: midatl, cint: 18, cmax: 1566.0, cmin: 1422.0}
+    - {$region: mideast, cint: 15, cmax: 1530.0, cmin: 1425.0, scale: log_scale}
+    - {$region: nam, cint: 38, cmax: 1558.0, cmin: 1254.0}
+    - {$region: nasia, cint: 28, cmax: 1568.0, cmin: 1344.0}
+    - {$region: natl, cint: 31, cmax: 1581.0, cmin: 1333.0, scale: log_scale}
+    - {$region: nepacific, cint: 35, cmax: 1575.0, cmin: 1295.0, scale: log_scale}
+    - {$region: npac, cint: 36, cmax: 1548.0, cmin: 1260.0}
+    - {$region: nps, cint: 42, cmax: 1554.0, cmin: 1218.0}
+    - {$region: ortho, cint: 62, cmax: 1550.0, cmin: 1054.0, scale: log_scale}
+    - {$region: pacific, cint: 53, cmax: 1537.0, cmin: 1113.0, scale: log_scale}
+    - {$region: sam, cint: 42, cmax: 1512.0, cmin: 1218.0, scale: log_scale}
+    - {$region: sevseas, cint: 34, cmax: 1564.0, cmin: 1292.0, scale: log_scale}
+    - {$region: siberia, cint: 32, cmax: 1536.0, cmin: 1280.0}
+    - {$region: sps, cint: 59, cmax: 1534.0, cmin: 1062.0}
+    - {$region: usa, cint: 30, cmax: 1560.0, cmin: 1320.0, scale: log_scale}
+
+    ivt_attr:
+    - {$region: africa, cint: 61, cmax: 549.0, cmin: 61.0, scale: exp_scale}
+    - {$region: alaska, cint: 33, cmax: 297.0, cmin: 33.0, scale: exp_scale}
+    - {$region: atlantic, cint: 57, cmax: 513.0, cmin: 57.0, scale: exp_scale}
+    - {$region: australia, cint: 38, cmax: 380.0, cmin: 76.0}
+    - {$region: brazil, cint: 46, cmax: 414.0, cmin: 46.0}
+    - {$region: camer, cint: 54, cmax: 540.0, cmin: 108.0, scale: exp_scale}
+    - {$region: carib, cint: 52, cmax: 520.0, cmin: 104.0}
+    - {$region: conus, cint: 37, cmax: 370.0, cmin: 74.0, scale: exp_scale}
+    - {$region: eastasia, cint: 61, cmax: 549.0, cmin: 61.0, scale: exp_scale}
+    - {$region: ensoext, cint: 62, cmax: 558.0, cmin: 62.0, scale: exp_scale}
+    - {$region: enso, cint: 57, cmax: 513.0, cmin: 57.0}
+    - {$region: europe, cint: 34, cmax: 306.0, cmin: 34.0}
+    - {$region: global, cint: 64, cmax: 576.0, cmin: 64.0, scale: exp_scale}
+    - {$region: greenland, cint: 25, cmax: 225.0, cmin: 25.0, scale: exp_scale}
+    - {$region: hawaii, cint: 34, cmax: 374.0, cmin: 102.0}
+    - {$region: indian, cint: 62, cmax: 558.0, cmin: 62.0, scale: exp_scale}
+    - {$region: india, cint: 63, cmax: 567.0, cmin: 63.0, scale: exp_scale}
+    - {$region: indonesia, cint: 48, cmax: 528.0, cmin: 96.0}
+    - {$region: midatl, cint: 27, cmax: 351.0, cmin: 135.0}
+    - {$region: mideast, cint: 60, cmax: 540.0, cmin: 60.0, scale: exp_scale}
+    - {$region: nam, cint: 41, cmax: 369.0, cmin: 41.0, scale: exp_scale}
+    - {$region: nasia, cint: 51, cmax: 459.0, cmin: 51.0, scale: exp_scale}
+    - {$region: natl, cint: 56, cmax: 560.0, cmin: 112.0, scale: exp_scale}
+    - {$region: nepacific, cint: 40, cmax: 360.0, cmin: 40.0}
+    - {$region: npac, cint: 58, cmax: 522.0, cmin: 58.0}
+    - {$region: nps, cint: 58, cmax: 522.0, cmin: 58.0, scale: exp_scale}
+    - {$region: ortho, cint: 59, cmax: 531.0, cmin: 59.0, scale: exp_scale}
+    - {$region: pacific, cint: 58, cmax: 522.0, cmin: 58.0, scale: exp_scale}
+    - {$region: sam, cint: 57, cmax: 513.0, cmin: 57.0, scale: exp_scale}
+    - {$region: sevseas, cint: 63, cmax: 567.0, cmin: 63.0, scale: exp_scale}
+    - {$region: siberia, cint: 41, cmax: 369.0, cmin: 41.0, scale: exp_scale}
+    - {$region: sps, cint: 37, cmax: 333.0, cmin: 37.0, scale: exp_scale}
+    - {$region: usa, cint: 35, cmax: 350.0, cmin: 70.0, scale: exp_scale}
+
+    ocembb_attr:
+     - {'$region': enso, cmin: 0.0, cmax: 0.4, cint: 0.04, scale: exp_scale}
+     - {'$region': ensoext, cmin: 0.0, cmax: 0.5, cint: 0.1, scale: exp_scale}
+     - {'$region': nam, cmin: 0.0, cmax: 0.24, cint: 0.02, scale: exp_scale}
+     - {'$region': usa, cmin: 0.0, cmax: 0.24, cint: 0.02, scale: exp_scale}
+     - {'$region': midatl, cmin: 0.0, cmax: 0.018, cint: 0.002, scale: exp_scale}
+     - {'$region': conus, cmin: 0.0, cmax: 0.24, cint: 0.02, scale: exp_scale}
+     - {'$region': npac, cmin: 0.0, cmax: 0.5, cint: 0.1, scale: exp_scale}
+     - {'$region': nepacific, cmin: 0.0, cmax: 0.22, cint: 0.02, scale: exp_scale}
+     - {'$region': nps, cmin: 0.0, cmax: 0.22, cint: 0.02, scale: exp_scale}
+     - {'$region': sps, cmin: 0.0, cmax: 0.24, cint: 0.02, scale: exp_scale}
+     - {'$region': australia, cmin: 0.0, cmax: 0.16, cint: 0.02, scale: exp_scale}
+     - {'$region': sevseas, cmin: 0.0, cmax: 0.5, cint: 0.1, scale: exp_scale}
+     - {'$region': natl, cmin: 0.0, cmax: 0.2, cint: 0.02, scale: exp_scale}
+     - {'$region': sam, cmin: 0.0, cmax: 0.24, cint: 0.02, scale: exp_scale}
+     - {'$region': carib, cmin: 0.0, cmax: 0.08, cint: 0.01, scale: exp_scale}
+     - {'$region': camer, cmin: 0.0, cmax: 0.16, cint: 0.02, scale: exp_scale}
+     - {'$region': africa, cmin: 0.0, cmax: 0.22, cint: 0.02, scale: exp_scale}
+     - {'$region': europe, cmin: 0.0, cmax: 0.18, cint: 0.02, scale: exp_scale}
+     - {'$region': eastasia, cmin: 0.0, cmax: 0.16, cint: 0.02, scale: exp_scale}
+     - {'$region': india, cmin: 0.0, cmax: 0.13, cint: 0.01, scale: exp_scale}
+     - {'$region': mideast, cmin: 0.0, cmax: 0.18, cint: 0.02, scale: exp_scale}
+     - {'$region': indonesia, cmin: 0.0, cmax: 0.5, cint: 0.1, scale: exp_scale}
+     - {'$region': global, cmin: 0.0, cmax: 0.5, cint: 0.1, scale: exp_scale}
+     - {'$region': pacific, cmin: 0.0, cmax: 0.5, cint: 0.1, scale: exp_scale}
+     - {'$region': atlantic, cmin: 0.0, cmax: 0.24, cint: 0.03, scale: exp_scale}
+     - {'$region': indian, cmin: 0.0, cmax: 0.5, cint: 0.1, scale: exp_scale}
+     - {'$region': ortho, cmin: 0.0, cmax: 0.24, cint: 0.03, scale: exp_scale}
+     - {'$region': greenland, cmin: 0.0, cmax: 0.16, cint: 0.02, scale: exp_scale}
+     - {'$region': nasia, cmin: 0.0, cmax: 0.16, cint: 0.02, scale: exp_scale}
+     - {'$region': brazil, cmin: 0.0, cmax: 0.22, cint: 0.02, scale: exp_scale}
+     - {'$region': siberia, cmin: 0.0, cmax: 0.16, cint: 0.02, scale: exp_scale}
+     - {'$region': alaska, cmin: 0.0, cmax: 0.07, cint: 0.01, scale: exp_scale}
+     - {'$region': hawaii, cmin: 0.0, cmax: 0.022, cint: 0.002, scale: exp_scale}
+
+    omega500_attr:
+    - {$region: africa, cint: 0.1, cmax: 0.3, cmin: -0.3}
+    - {$region: alaska, cint: 0.1, cmax: 0.3, cmin: -0.2}
+    - {$region: atlantic, cint: 0.2, cmax: 1.2, cmin: -0.4, scale: exp_scale}
+    - {$region: australia, cint: 0.1, cmax: 0.3, cmin: -0.2}
+    - {$region: brazil, cint: 0.2, cmax: 1.2, cmin: -0.4, scale: exp_scale}
+    - {$region: camer, cint: 0.1, cmax: 0.3, cmin: -0.5}
+    - {$region: carib, cint: 0.1, cmax: 0.1, cmin: -0.5, scale: log_scale}
+    - {$region: conus, cint: 0.1, cmax: 0.5, cmin: -0.2}
+    - {$region: eastasia, cint: 0.1, cmax: 0.6, cmin: -0.4}
+    - {$region: ensoext, cint: 0.2, cmax: 0.6, cmin: -0.6}
+    - {$region: enso, cint: 0.1, cmax: 0.4, cmin: -0.7}
+    - {$region: europe, cint: 0.1, cmax: 0.3, cmin: -0.2}
+    - {$region: global, cint: 0.2, cmax: 1.2, cmin: -0.6}
+    - {$region: greenland, cint: 0.1, cmax: 0.2, cmin: -0.3}
+    - {$region: hawaii, cint: 0.03, cmax: 0.18, cmin: -0.06, scale: exp_scale}
+    - {$region: indian, cint: 0.1, cmax: 0.4, cmin: -0.7}
+    - {$region: india, cint: 0.1, cmax: 0.3, cmin: -0.4}
+    - {$region: indonesia, cint: 0.1, cmax: 0.0, cmin: -0.7, scale: log_scale}
+    - {$region: midatl, cint: 0.04, cmax: 0.16, cmin: -0.16}
+    - {$region: mideast, cint: 0.1, cmax: 0.3, cmin: -0.5}
+    - {$region: nam, cint: 0.1, cmax: 0.5, cmin: -0.2}
+    - {$region: nasia, cint: 0.1, cmax: 0.6, cmin: -0.4}
+    - {$region: natl, cint: 0.1, cmax: 0.4, cmin: -0.5}
+    - {$region: nepacific, cint: 0.1, cmax: 0.3, cmin: -0.2}
+    - {$region: npac, cint: 0.1, cmax: 0.6, cmin: -0.3}
+    - {$region: nps, cint: 0.1, cmax: 0.6, cmin: -0.4}
+    - {$region: ortho, cint: 0.2, cmax: 1.2, cmin: -0.4, scale: exp_scale}
+    - {$region: pacific, cint: 0.2, cmax: 0.8, cmin: -0.6}
+    - {$region: sam, cint: 0.2, cmax: 1.2, cmin: -0.4, scale: exp_scale}
+    - {$region: sevseas, cint: 0.2, cmax: 0.6, cmin: -0.6}
+    - {$region: siberia, cint: 0.1, cmax: 0.3, cmin: -0.3}
+    - {$region: sps, cint: 0.2, cmax: 1.0, cmin: -0.4, scale: exp_scale}
+    - {$region: usa, cint: 0.1, cmax: 0.5, cmin: -0.2}
+
+    prectot_attr:
+    - {$region: africa, cint: 6, cmax: 48.0, cmin: 6.0, scale: exp_scale}
+    - {$region: alaska, cint: 2, cmax: 20.0, cmin: 2.0, scale: exp_scale}
+    - {$region: atlantic, cint: 8, cmax: 72.0, cmin: 8.0, scale: exp_scale}
+    - {$region: australia, cint: 2, cmax: 20.0, cmin: 2.0, scale: exp_scale}
+    - {$region: brazil, cint: 8, cmax: 72.0, cmin: 8.0, scale: exp_scale}
+    - {$region: camer, cint: 8, cmax: 72.0, cmin: 8.0, scale: exp_scale}
+    - {$region: carib, cint: 8, cmax: 72.0, cmin: 8.0, scale: exp_scale}
+    - {$region: conus, cint: 2, cmax: 18.0, cmin: 2.0, scale: exp_scale}
+    - {$region: eastasia, cint: 5, cmax: 45.0, cmin: 5.0, scale: exp_scale}
+    - {$region: ensoext, cint: 14, cmax: 126.0, cmin: 14.0, scale: exp_scale}
+    - {$region: enso, cint: 14, cmax: 126.0, cmin: 14.0, scale: exp_scale}
+    - {$region: europe, cint: 1, cmax: 12.0, cmin: 1.0, scale: exp_scale}
+    - {$region: global, cint: 14, cmax: 126.0, cmin: 14.0, scale: exp_scale}
+    - {$region: greenland, cint: 2, cmax: 14.0, cmin: 2.0, scale: exp_scale}
+    - {$region: hawaii, cint: 2, cmax: 16.0, cmin: 2.0, scale: exp_scale}
+    - {$region: indian, cint: 14, cmax: 126.0, cmin: 14.0, scale: exp_scale}
+    - {$region: india, cint: 4, cmax: 40.0, cmin: 4.0, scale: exp_scale}
+    - {$region: indonesia, cint: 14, cmax: 126.0, cmin: 14.0, scale: exp_scale}
+    - {$region: midatl, cint: 0.6, cmax: 7.8, cmin: 2.4, scale: exp_scale}
+    - {$region: mideast, cint: 4, cmax: 32.0, cmin: 4.0, scale: exp_scale}
+    - {$region: nam, cint: 3, cmax: 24.0, cmin: 3.0, scale: exp_scale}
+    - {$region: nasia, cint: 4, cmax: 40.0, cmin: 4.0, scale: exp_scale}
+    - {$region: natl, cint: 8, cmax: 72.0, cmin: 8.0, scale: exp_scale}
+    - {$region: nepacific, cint: 3, cmax: 24.0, cmin: 3.0, scale: exp_scale}
+    - {$region: npac, cint: 5, cmax: 45.0, cmin: 5.0, scale: exp_scale}
+    - {$region: nps, cint: 3, cmax: 30.0, cmin: 3.0, scale: exp_scale}
+    - {$region: ortho, cint: 8, cmax: 72.0, cmin: 8.0, scale: exp_scale}
+    - {$region: pacific, cint: 14, cmax: 126.0, cmin: 14.0, scale: exp_scale}
+    - {$region: sam, cint: 8, cmax: 72.0, cmin: 8.0, scale: exp_scale}
+    - {$region: sevseas, cint: 14, cmax: 126.0, cmin: 14.0, scale: exp_scale}
+    - {$region: siberia, cint: 1, cmax: 10.0, cmin: 1.0, scale: exp_scale}
+    - {$region: sps, cint: 4, cmax: 36.0, cmin: 4.0, scale: exp_scale}
+    - {$region: usa, cint: 3, cmax: 24.0, cmin: 3.0, scale: exp_scale}
+
+    swgcre_attr:
+    - {$region: africa, cint: 16, cmax: 144.0, cmin: 16.0, scale: exp_scale}
+    - {$region: alaska, cint: 18, cmax: 162.0, cmin: 18.0, scale: exp_scale}
+    - {$region: atlantic, cint: 22, cmax: 198.0, cmin: 22.0, scale: exp_scale}
+    - {$region: australia, cint: 19, cmax: 171.0, cmin: 19.0, scale: exp_scale}
+    - {$region: brazil, cint: 18, cmax: 162.0, cmin: 18.0, scale: exp_scale}
+    - {$region: camer, cint: 18, cmax: 162.0, cmin: 18.0, scale: exp_scale}
+    - {$region: carib, cint: 18, cmax: 162.0, cmin: 18.0, scale: exp_scale}
+    - {$region: conus, cint: 14, cmax: 126.0, cmin: 14.0, scale: exp_scale}
+    - {$region: eastasia, cint: 17, cmax: 153.0, cmin: 17.0, scale: exp_scale}
+    - {$region: ensoext, cint: 18, cmax: 162.0, cmin: 18.0, scale: exp_scale}
+    - {$region: enso, cint: 18, cmax: 162.0, cmin: 18.0, scale: exp_scale}
+    - {$region: europe, cint: 16, cmax: 144.0, cmin: 16.0, scale: exp_scale}
+    - {$region: global, cint: 22, cmax: 198.0, cmin: 22.0, scale: exp_scale}
+    - {$region: greenland, cint: 18, cmax: 162.0, cmin: 18.0, scale: exp_scale}
+    - {$region: hawaii, cint: 9, cmax: 99.0, cmin: 27.0, scale: exp_scale}
+    - {$region: indian, cint: 21, cmax: 189.0, cmin: 21.0, scale: exp_scale}
+    - {$region: india, cint: 16, cmax: 144.0, cmin: 16.0, scale: exp_scale}
+    - {$region: indonesia, cint: 17, cmax: 153.0, cmin: 17.0}
+    - {$region: midatl, cint: 11, cmax: 121.0, cmin: 33.0, scale: exp_scale}
+    - {$region: mideast, cint: 14, cmax: 126.0, cmin: 14.0, scale: exp_scale}
+    - {$region: nam, cint: 18, cmax: 162.0, cmin: 18.0, scale: exp_scale}
+    - {$region: nasia, cint: 16, cmax: 144.0, cmin: 16.0, scale: exp_scale}
+    - {$region: natl, cint: 18, cmax: 162.0, cmin: 18.0, scale: exp_scale}
+    - {$region: nepacific, cint: 18, cmax: 162.0, cmin: 18.0, scale: exp_scale}
+    - {$region: npac, cint: 19, cmax: 171.0, cmin: 19.0, scale: exp_scale}
+    - {$region: nps, cint: 19, cmax: 171.0, cmin: 19.0, scale: exp_scale}
+    - {$region: ortho, cint: 22, cmax: 198.0, cmin: 22.0, scale: exp_scale}
+    - {$region: pacific, cint: 22, cmax: 198.0, cmin: 22.0, scale: exp_scale}
+    - {$region: sam, cint: 20, cmax: 180.0, cmin: 20.0, scale: exp_scale}
+    - {$region: sevseas, cint: 18, cmax: 162.0, cmin: 18.0}
+    - {$region: siberia, cint: 19, cmax: 171.0, cmin: 19.0, scale: exp_scale}
+    - {$region: sps, cint: 22, cmax: 198.0, cmin: 22.0, scale: exp_scale}
+    - {$region: usa, cint: 14, cmax: 126.0, cmin: 14.0, scale: exp_scale}
+
+    t2m_attr:
+    - {$region: africa, cint: 5, cmax: 35.0, cmin: -5.0, scale: log_scale}
+    - {$region: alaska, cint: 5, cmax: 15.0, cmin: -25.0}
+    - {$region: atlantic, cint: 7, cmax: 35.0, cmin: -28.0, scale: log_scale}
+    - {$region: australia, cint: 4, cmax: 32.0, cmin: 4.0}
+    - {$region: brazil, cint: 4, cmax: 28.0, cmin: -4.0, scale: log_scale}
+    - {$region: camer, cint: 3, cmax: 30.0, cmin: 6.0, scale: log_scale}
+    - {$region: carib, cint: 2, cmax: 30.0, cmin: 14.0, scale: log_scale}
+    - {$region: conus, cint: 6, cmax: 30.0, cmin: -18.0}
+    - {$region: eastasia, cint: 7, cmax: 35.0, cmin: -21.0}
+    - {$region: ensoext, cint: 6, cmax: 36.0, cmin: -12.0, scale: log_scale}
+    - {$region: enso, cint: 4, cmax: 32.0, cmin: -4.0, scale: log_scale}
+    - {$region: europe, cint: 7, cmax: 28.0, cmin: -28.0}
+    - {$region: global, cint: 11, cmax: 33.0, cmin: -55.0, scale: log_scale}
+    - {$region: greenland, cint: 6, cmax: 6.0, cmin: -36.0}
+    - {$region: hawaii, cint: 1, cmax: 27.0, cmin: 17.0, scale: log_scale}
+    - {$region: indian, cint: 5, cmax: 35.0, cmin: -5.0}
+    - {$region: india, cint: 6, cmax: 36.0, cmin: -12.0, scale: log_scale}
+    - {$region: indonesia, cint: 2, cmax: 32.0, cmin: 14.0, scale: log_scale}
+    - {$region: midatl, cint: 4, cmax: 24.0, cmin: -4.0}
+    - {$region: mideast, cint: 5, cmax: 35.0, cmin: -10.0, scale: log_scale}
+    - {$region: nam, cint: 7, cmax: 28.0, cmin: -28.0}
+    - {$region: nasia, cint: 6, cmax: 36.0, cmin: -18.0}
+    - {$region: natl, cint: 6, cmax: 30.0, cmin: -12.0, scale: log_scale}
+    - {$region: nepacific, cint: 7, cmax: 28.0, cmin: -28.0, scale: log_scale}
+    - {$region: npac, cint: 8, cmax: 24.0, cmin: -32.0, scale: log_scale}
+    - {$region: nps, cint: 8, cmax: 32.0, cmin: -32.0}
+    - {$region: ortho, cint: 10, cmax: 30.0, cmin: -50.0, scale: log_scale}
+    - {$region: pacific, cint: 8, cmax: 24.0, cmin: -32.0, scale: log_scale}
+    - {$region: sam, cint: 4, cmax: 28.0, cmin: -8.0, scale: log_scale}
+    - {$region: sevseas, cint: 7, cmax: 35.0, cmin: -21.0, scale: log_scale}
+    - {$region: siberia, cint: 7, cmax: 21.0, cmin: -35.0}
+    - {$region: sps, cint: 10, cmax: 20.0, cmin: -60.0}
+    - {$region: usa, cint: 6, cmax: 30.0, cmin: -18.0}
+
+    t2mmax_attr:
+    - {$region: africa, cint: 5, cmax: 45.0, cmin: 0.0}
+    - {$region: alaska, cint: 5, cmax: 20.0, cmin: -20.0}
+    - {$region: atlantic, cint: 8, cmax: 40.0, cmin: -24.0}
+    - {$region: australia, cint: 4, cmax: 40.0, cmin: 8.0}
+    - {$region: brazil, cint: 4, cmax: 36.0, cmin: 0.0, scale: log_scale}
+    - {$region: camer, cint: 3, cmax: 39.0, cmin: 15.0}
+    - {$region: carib, cint: 2, cmax: 38.0, cmin: 20.0}
+    - {$region: conus, cint: 6, cmax: 36.0, cmin: -12.0}
+    - {$region: eastasia, cint: 7, cmax: 42.0, cmin: -21.0}
+    - {$region: ensoext, cint: 6, cmax: 42.0, cmin: -6.0}
+    - {$region: enso, cint: 4, cmax: 40.0, cmin: 4.0}
+    - {$region: europe, cint: 8, cmax: 40.0, cmin: -24.0}
+    - {$region: global, cint: 11, cmax: 33.0, cmin: -55.0}
+    - {$region: greenland, cint: 6, cmax: 12.0, cmin: -36.0}
+    - {$region: hawaii, cint: 1, cmax: 27.0, cmin: 19.0}
+    - {$region: indian, cint: 5, cmax: 40.0, cmin: 0.0}
+    - {$region: india, cint: 6, cmax: 42.0, cmin: -6.0, scale: log_scale}
+    - {$region: indonesia, cint: 3, cmax: 39.0, cmin: 18.0}
+    - {$region: midatl, cint: 4, cmax: 32.0, cmin: 0.0}
+    - {$region: mideast, cint: 6, cmax: 42.0, cmin: 0.0}
+    - {$region: nam, cint: 8, cmax: 40.0, cmin: -24.0}
+    - {$region: nasia, cint: 7, cmax: 42.0, cmin: -14.0}
+    - {$region: natl, cint: 6, cmax: 42.0, cmin: -12.0}
+    - {$region: nepacific, cint: 7, cmax: 35.0, cmin: -21.0}
+    - {$region: npac, cint: 8, cmax: 32.0, cmin: -32.0, scale: log_scale}
+    - {$region: nps, cint: 9, cmax: 36.0, cmin: -27.0}
+    - {$region: ortho, cint: 11, cmax: 33.0, cmin: -55.0}
+    - {$region: pacific, cint: 8, cmax: 32.0, cmin: -32.0, scale: log_scale}
+    - {$region: sam, cint: 5, cmax: 35.0, cmin: -5.0}
+    - {$region: sevseas, cint: 7, cmax: 42.0, cmin: -14.0, scale: log_scale}
+    - {$region: siberia, cint: 8, cmax: 32.0, cmin: -32.0}
+    - {$region: sps, cint: 10, cmax: 30.0, cmin: -50.0}
+    - {$region: usa, cint: 7, cmax: 35.0, cmin: -14.0}
+
+    t2mmin_attr:
+    - {$region: africa, cint: 5, cmax: 30.0, cmin: -10.0, scale: log_scale}
+    - {$region: alaska, cint: 5, cmax: 10.0, cmin: -30.0}
+    - {$region: atlantic, cint: 7, cmax: 21.0, cmin: -28.0, scale: log_scale}
+    - {$region: australia, cint: 3, cmax: 27.0, cmin: 0.0}
+    - {$region: brazil, cint: 4, cmax: 24.0, cmin: -12.0, scale: log_scale}
+    - {$region: camer, cint: 3, cmax: 27.0, cmin: 0.0, scale: log_scale}
+    - {$region: carib, cint: 2, cmax: 26.0, cmin: 10.0, scale: log_scale}
+    - {$region: conus, cint: 6, cmax: 24.0, cmin: -18.0}
+    - {$region: eastasia, cint: 7, cmax: 28.0, cmin: -28.0}
+    - {$region: ensoext, cint: 6, cmax: 30.0, cmin: -18.0, scale: log_scale}
+    - {$region: enso, cint: 4, cmax: 24.0, cmin: -8.0, scale: log_scale}
+    - {$region: europe, cint: 6, cmax: 24.0, cmin: -30.0, scale: log_scale}
+    - {$region: global, cint: 10, cmax: 20.0, cmin: -60.0, scale: log_scale}
+    - {$region: greenland, cint: 6, cmax: 6.0, cmin: -42.0}
+    - {$region: hawaii, cint: 1, cmax: 26.0, cmin: 14.0, scale: log_scale}
+    - {$region: indian, cint: 5, cmax: 30.0, cmin: -15.0, scale: log_scale}
+    - {$region: india, cint: 6, cmax: 24.0, cmin: -18.0, scale: log_scale}
+    - {$region: indonesia, cint: 2, cmax: 26.0, cmin: 10.0, scale: log_scale}
+    - {$region: midatl, cint: 4, cmax: 24.0, cmin: -8.0}
+    - {$region: mideast, cint: 5, cmax: 30.0, cmin: -15.0, scale: log_scale}
+    - {$region: nam, cint: 7, cmax: 21.0, cmin: -35.0}
+    - {$region: nasia, cint: 6, cmax: 24.0, cmin: -24.0}
+    - {$region: natl, cint: 6, cmax: 24.0, cmin: -18.0, scale: log_scale}
+    - {$region: nepacific, cint: 7, cmax: 21.0, cmin: -28.0, scale: log_scale}
+    - {$region: npac, cint: 7, cmax: 21.0, cmin: -35.0, scale: log_scale}
+    - {$region: nps, cint: 8, cmax: 24.0, cmin: -40.0}
+    - {$region: ortho, cint: 10, cmax: 20.0, cmin: -60.0, scale: log_scale}
+    - {$region: pacific, cint: 8, cmax: 24.0, cmin: -40.0, scale: log_scale}
+    - {$region: sam, cint: 4, cmax: 24.0, cmin: -12.0, scale: log_scale}
+    - {$region: sevseas, cint: 7, cmax: 28.0, cmin: -28.0, scale: log_scale}
+    - {$region: siberia, cint: 7, cmax: 21.0, cmin: -35.0}
+    - {$region: sps, cint: 10, cmax: 20.0, cmin: -60.0}
+    - {$region: usa, cint: 6, cmax: 24.0, cmin: -24.0}
+
+    tqv_attr:
+    - {$region: africa, cint: 6, cmax: 54.0, cmin: 12.0}
+    - {$region: alaska, cint: 2, cmax: 24.0, cmin: 4.0, scale: exp_scale}
+    - {$region: atlantic, cint: 6, cmax: 54.0, cmin: 6.0}
+    - {$region: australia, cint: 5, cmax: 55.0, cmin: 10.0, scale: exp_scale}
+    - {$region: brazil, cint: 6, cmax: 54.0, cmin: 6.0}
+    - {$region: camer, cint: 6, cmax: 60.0, cmin: 12.0}
+    - {$region: carib, cint: 4, cmax: 56.0, cmin: 20.0}
+    - {$region: conus, cint: 5, cmax: 50.0, cmin: 10.0, scale: exp_scale}
+    - {$region: eastasia, cint: 7, cmax: 63.0, cmin: 7.0, scale: exp_scale}
+    - {$region: ensoext, cint: 7, cmax: 63.0, cmin: 7.0}
+    - {$region: enso, cint: 6, cmax: 60.0, cmin: 6.0}
+    - {$region: europe, cint: 3, cmax: 30.0, cmin: 3.0}
+    - {$region: global, cint: 7, cmax: 63.0, cmin: 7.0, scale: exp_scale}
+    - {$region: greenland, cint: 2, cmax: 20.0, cmin: 2.0, scale: exp_scale}
+    - {$region: hawaii, cint: 4, cmax: 52.0, cmin: 20.0}
+    - {$region: indian, cint: 7, cmax: 63.0, cmin: 7.0}
+    - {$region: india, cint: 7, cmax: 63.0, cmin: 7.0}
+    - {$region: indonesia, cint: 4, cmax: 60.0, cmin: 24.0, scale: log_scale}
+    - {$region: midatl, cint: 4, cmax: 44.0, cmin: 12.0}
+    - {$region: mideast, cint: 6, cmax: 54.0, cmin: 6.0, scale: exp_scale}
+    - {$region: nam, cint: 5, cmax: 50.0, cmin: 5.0, scale: exp_scale}
+    - {$region: nasia, cint: 7, cmax: 63.0, cmin: 7.0, scale: exp_scale}
+    - {$region: natl, cint: 6, cmax: 60.0, cmin: 6.0}
+    - {$region: nepacific, cint: 5, cmax: 50.0, cmin: 5.0, scale: exp_scale}
+    - {$region: npac, cint: 6, cmax: 60.0, cmin: 6.0}
+    - {$region: nps, cint: 6, cmax: 54.0, cmin: 6.0, scale: exp_scale}
+    - {$region: ortho, cint: 6, cmax: 54.0, cmin: 6.0, scale: exp_scale}
+    - {$region: pacific, cint: 6, cmax: 60.0, cmin: 6.0}
+    - {$region: sam, cint: 6, cmax: 54.0, cmin: 6.0}
+    - {$region: sevseas, cint: 7, cmax: 63.0, cmin: 7.0}
+    - {$region: siberia, cint: 4, cmax: 36.0, cmin: 4.0, scale: exp_scale}
+    - {$region: sps, cint: 4, cmax: 36.0, cmin: 4.0, scale: exp_scale}
+    - {$region: usa, cint: 5, cmax: 50.0, cmin: 5.0, scale: exp_scale}
+
+    ts_attr:
+    - {$region: africa, cint: 6, cmax: 36.0, cmin: -12.0, scale: log_scale}
+    - {$region: alaska, cint: 5, cmax: 15.0, cmin: -30.0}
+    - {$region: atlantic, cint: 7, cmax: 35.0, cmin: -28.0, scale: log_scale}
+    - {$region: australia, cint: 4, cmax: 32.0, cmin: 0.0}
+    - {$region: brazil, cint: 5, cmax: 30.0, cmin: -10.0, scale: log_scale}
+    - {$region: camer, cint: 3, cmax: 33.0, cmin: 6.0, scale: log_scale}
+    - {$region: carib, cint: 2, cmax: 32.0, cmin: 16.0, scale: log_scale}
+    - {$region: conus, cint: 6, cmax: 30.0, cmin: -18.0}
+    - {$region: eastasia, cint: 7, cmax: 35.0, cmin: -28.0}
+    - {$region: ensoext, cint: 6, cmax: 36.0, cmin: -12.0, scale: log_scale}
+    - {$region: enso, cint: 5, cmax: 35.0, cmin: -5.0, scale: log_scale}
+    - {$region: europe, cint: 8, cmax: 32.0, cmin: -32.0}
+    - {$region: global, cint: 12, cmax: 36.0, cmin: -60.0, scale: log_scale}
+    - {$region: greenland, cint: 6, cmax: 6.0, cmin: -42.0}
+    - {$region: hawaii, cint: 1, cmax: 28.0, cmin: 19.0, scale: log_scale}
+    - {$region: indian, cint: 6, cmax: 36.0, cmin: -6.0}
+    - {$region: india, cint: 7, cmax: 35.0, cmin: -14.0, scale: log_scale}
+    - {$region: indonesia, cint: 2, cmax: 34.0, cmin: 14.0, scale: log_scale}
+    - {$region: midatl, cint: 4, cmax: 24.0, cmin: -4.0}
+    - {$region: mideast, cint: 6, cmax: 36.0, cmin: -12.0, scale: log_scale}
+    - {$region: nam, cint: 8, cmax: 32.0, cmin: -32.0}
+    - {$region: nasia, cint: 7, cmax: 35.0, cmin: -21.0}
+    - {$region: natl, cint: 6, cmax: 36.0, cmin: -12.0, scale: log_scale}
+    - {$region: nepacific, cint: 7, cmax: 28.0, cmin: -28.0, scale: log_scale}
+    - {$region: npac, cint: 8, cmax: 32.0, cmin: -40.0, scale: log_scale}
+    - {$region: nps, cint: 9, cmax: 36.0, cmin: -36.0}
+    - {$region: ortho, cint: 11, cmax: 33.0, cmin: -55.0, scale: log_scale}
+    - {$region: pacific, cint: 8, cmax: 32.0, cmin: -40.0, scale: log_scale}
+    - {$region: sam, cint: 5, cmax: 30.0, cmin: -10.0, scale: log_scale}
+    - {$region: sevseas, cint: 7, cmax: 35.0, cmin: -21.0, scale: log_scale}
+    - {$region: siberia, cint: 8, cmax: 24.0, cmin: -40.0}
+    - {$region: sps, cint: 11, cmax: 22.0, cmin: -66.0}
+    - {$region: usa, cint: 6, cmax: 30.0, cmin: -24.0}
+
+    u250_attr:
+    - {$region: africa, cint: 7, cmax: 49.0, cmin: -7.0}
+    - {$region: alaska, cint: 3, cmax: 27.0, cmin: 0.0}
+    - {$region: atlantic, cint: 7, cmax: 49.0, cmin: -7.0}
+    - {$region: australia, cint: 6, cmax: 48.0, cmin: 0.0}
+    - {$region: brazil, cint: 5, cmax: 30.0, cmin: -10.0}
+    - {$region: camer, cint: 5, cmax: 35.0, cmin: -10.0}
+    - {$region: carib, cint: 4, cmax: 32.0, cmin: -4.0}
+    - {$region: conus, cint: 5, cmax: 45.0, cmin: 0.0}
+    - {$region: eastasia, cint: 9, cmax: 63.0, cmin: -9.0}
+    - {$region: ensoext, cint: 9, cmax: 63.0, cmin: -9.0, scale: exp_scale}
+    - {$region: enso, cint: 9, cmax: 63.0, cmin: -9.0, scale: exp_scale}
+    - {$region: europe, cint: 5, cmax: 45.0, cmin: 5.0, scale: exp_scale}
+    - {$region: global, cint: 9, cmax: 63.0, cmin: -9.0, scale: exp_scale}
+    - {$region: greenland, cint: 3, cmax: 27.0, cmin: -3.0}
+    - {$region: hawaii, cint: 5, cmax: 45.0, cmin: 0.0}
+    - {$region: indian, cint: 8, cmax: 56.0, cmin: -8.0}
+    - {$region: india, cint: 7, cmax: 49.0, cmin: -7.0}
+    - {$region: indonesia, cint: 3, cmax: 15.0, cmin: -12.0, scale: exp_scale}
+    - {$region: midatl, cint: 5, cmax: 45.0, cmin: 5.0}
+    - {$region: mideast, cint: 7, cmax: 49.0, cmin: -7.0}
+    - {$region: nam, cint: 5, cmax: 45.0, cmin: 0.0}
+    - {$region: nasia, cint: 7, cmax: 49.0, cmin: -7.0}
+    - {$region: natl, cint: 6, cmax: 42.0, cmin: -6.0}
+    - {$region: nepacific, cint: 5, cmax: 40.0, cmin: 0.0}
+    - {$region: npac, cint: 9, cmax: 63.0, cmin: -9.0, scale: exp_scale}
+    - {$region: nps, cint: 8, cmax: 64.0, cmin: 0.0, scale: exp_scale}
+    - {$region: ortho, cint: 7, cmax: 49.0, cmin: -7.0}
+    - {$region: pacific, cint: 9, cmax: 63.0, cmin: -9.0}
+    - {$region: sam, cint: 5, cmax: 35.0, cmin: -10.0}
+    - {$region: sevseas, cint: 9, cmax: 63.0, cmin: -9.0, scale: exp_scale}
+    - {$region: siberia, cint: 5, cmax: 45.0, cmin: 0.0, scale: exp_scale}
+    - {$region: sps, cint: 6, cmax: 48.0, cmin: 0.0}
+    - {$region: usa, cint: 5, cmax: 45.0, cmin: 0.0}
+
+    u500_attr:
+    - {$region: africa, cint: 4, cmax: 20.0, cmin: -8.0}
+    - {$region: alaska, cint: 2, cmax: 16.0, cmin: -2.0}
+    - {$region: atlantic, cint: 4, cmax: 28.0, cmin: -8.0}
+    - {$region: australia, cint: 3, cmax: 24.0, cmin: -3.0}
+    - {$region: brazil, cint: 3, cmax: 18.0, cmin: -6.0}
+    - {$region: camer, cint: 3, cmax: 18.0, cmin: -6.0, scale: exp_scale}
+    - {$region: carib, cint: 3, cmax: 15.0, cmin: -6.0, scale: exp_scale}
+    - {$region: conus, cint: 4, cmax: 28.0, cmin: -4.0}
+    - {$region: eastasia, cint: 4, cmax: 32.0, cmin: -4.0}
+    - {$region: ensoext, cint: 5, cmax: 30.0, cmin: -5.0, scale: exp_scale}
+    - {$region: enso, cint: 5, cmax: 30.0, cmin: -5.0, scale: exp_scale}
+    - {$region: europe, cint: 3, cmax: 21.0, cmin: 0.0}
+    - {$region: global, cint: 5, cmax: 35.0, cmin: -5.0}
+    - {$region: greenland, cint: 2, cmax: 16.0, cmin: -4.0}
+    - {$region: hawaii, cint: 3, cmax: 24.0, cmin: -3.0, scale: exp_scale}
+    - {$region: indian, cint: 4, cmax: 28.0, cmin: -8.0}
+    - {$region: india, cint: 3, cmax: 21.0, cmin: -3.0, scale: exp_scale}
+    - {$region: indonesia, cint: 2, cmax: 6.0, cmin: -10.0}
+    - {$region: midatl, cint: 3, cmax: 27.0, cmin: 6.0}
+    - {$region: mideast, cint: 4, cmax: 24.0, cmin: -4.0}
+    - {$region: nam, cint: 4, cmax: 28.0, cmin: -4.0}
+    - {$region: nasia, cint: 3, cmax: 24.0, cmin: -3.0}
+    - {$region: natl, cint: 4, cmax: 28.0, cmin: -8.0, scale: exp_scale}
+    - {$region: nepacific, cint: 3, cmax: 24.0, cmin: -3.0}
+    - {$region: npac, cint: 5, cmax: 35.0, cmin: -5.0}
+    - {$region: nps, cint: 4, cmax: 36.0, cmin: 0.0, scale: exp_scale}
+    - {$region: ortho, cint: 4, cmax: 28.0, cmin: -8.0}
+    - {$region: pacific, cint: 5, cmax: 35.0, cmin: -5.0}
+    - {$region: sam, cint: 4, cmax: 20.0, cmin: -8.0}
+    - {$region: sevseas, cint: 5, cmax: 35.0, cmin: -5.0, scale: exp_scale}
+    - {$region: siberia, cint: 3, cmax: 24.0, cmin: 0.0, scale: exp_scale}
+    - {$region: sps, cint: 4, cmax: 28.0, cmin: -4.0}
+    - {$region: usa, cint: 4, cmax: 28.0, cmin: -4.0}
+
+    u850_attr:
+    - {$region: africa, cint: 3, cmax: 18.0, cmin: -9.0}
+    - {$region: alaska, cint: 2, cmax: 8.0, cmin: -6.0}
+    - {$region: atlantic, cint: 3, cmax: 15.0, cmin: -12.0}
+    - {$region: australia, cint: 3, cmax: 15.0, cmin: -9.0}
+    - {$region: brazil, cint: 2, cmax: 8.0, cmin: -8.0}
+    - {$region: camer, cint: 2, cmax: 4.0, cmin: -12.0}
+    - {$region: carib, cint: 2, cmax: 2.0, cmin: -12.0}
+    - {$region: conus, cint: 2, cmax: 10.0, cmin: -4.0}
+    - {$region: eastasia, cint: 2, cmax: 12.0, cmin: -8.0}
+    - {$region: ensoext, cint: 3, cmax: 18.0, cmin: -12.0, scale: exp_scale}
+    - {$region: enso, cint: 2, cmax: 8.0, cmin: -12.0}
+    - {$region: europe, cint: 2, cmax: 12.0, cmin: -8.0}
+    - {$region: global, cint: 4, cmax: 16.0, cmin: -16.0}
+    - {$region: greenland, cint: 3, cmax: 12.0, cmin: -12.0}
+    - {$region: hawaii, cint: 2, cmax: 8.0, cmin: -8.0, scale: exp_scale}
+    - {$region: indian, cint: 3, cmax: 18.0, cmin: -9.0}
+    - {$region: india, cint: 3, cmax: 18.0, cmin: -6.0}
+    - {$region: indonesia, cint: 2, cmax: 10.0, cmin: -8.0}
+    - {$region: midatl, cint: 1, cmax: 11.0, cmin: 0.0}
+    - {$region: mideast, cint: 3, cmax: 18.0, cmin: -9.0}
+    - {$region: nam, cint: 2, cmax: 10.0, cmin: -6.0}
+    - {$region: nasia, cint: 2, cmax: 10.0, cmin: -8.0}
+    - {$region: natl, cint: 3, cmax: 12.0, cmin: -12.0}
+    - {$region: nepacific, cint: 2, cmax: 10.0, cmin: -8.0}
+    - {$region: npac, cint: 3, cmax: 12.0, cmin: -9.0}
+    - {$region: nps, cint: 3, cmax: 12.0, cmin: -12.0}
+    - {$region: ortho, cint: 4, cmax: 12.0, cmin: -16.0}
+    - {$region: pacific, cint: 3, cmax: 15.0, cmin: -12.0}
+    - {$region: sam, cint: 3, cmax: 15.0, cmin: -12.0}
+    - {$region: sevseas, cint: 3, cmax: 15.0, cmin: -9.0}
+    - {$region: siberia, cint: 2, cmax: 10.0, cmin: -6.0}
+    - {$region: sps, cint: 4, cmax: 16.0, cmin: -16.0, scale: log_scale}
+    - {$region: usa, cint: 2, cmax: 10.0, cmin: -4.0}
+
+    uflxqv_attr:
+    - {$region: africa, cint: 86, cmax: 430.0, cmin: -258.0}
+    - {$region: alaska, cint: 30, cmax: 210.0, cmin: -30.0, scale: exp_scale}
+    - {$region: atlantic, cint: 93, cmax: 279.0, cmin: -465.0}
+    - {$region: australia, cint: 74, cmax: 296.0, cmin: -296.0}
+    - {$region: brazil, cint: 75, cmax: 225.0, cmin: -375.0}
+    - {$region: camer, cint: 80, cmax: 160.0, cmin: -480.0}
+    - {$region: carib, cint: 70, cmax: 70.0, cmin: -490.0}
+    - {$region: conus, cint: 55, cmax: 275.0, cmin: -165.0}
+    - {$region: eastasia, cint: 95, cmax: 475.0, cmin: -285.0}
+    - {$region: ensoext, cint: 118, cmax: 472.0, cmin: -472.0}
+    - {$region: enso, cint: 107, cmax: 428.0, cmin: -428.0}
+    - {$region: europe, cint: 42, cmax: 252.0, cmin: -84.0}
+    - {$region: global, cint: 118, cmax: 472.0, cmin: -472.0}
+    - {$region: greenland, cint: 21, cmax: 126.0, cmin: -42.0, scale: exp_scale}
+    - {$region: hawaii, cint: 68, cmax: 204.0, cmin: -340.0}
+    - {$region: indian, cint: 106, cmax: 530.0, cmin: -318.0}
+    - {$region: india, cint: 93, cmax: 465.0, cmin: -279.0}
+    - {$region: indonesia, cint: 96, cmax: 384.0, cmin: -384.0}
+    - {$region: midatl, cint: 30, cmax: 270.0, cmin: 30.0}
+    - {$region: mideast, cint: 82, cmax: 492.0, cmin: -164.0, scale: exp_scale}
+    - {$region: nam, cint: 54, cmax: 270.0, cmin: -162.0}
+    - {$region: nasia, cint: 74, cmax: 370.0, cmin: -222.0}
+    - {$region: natl, cint: 92, cmax: 276.0, cmin: -460.0}
+    - {$region: nepacific, cint: 64, cmax: 256.0, cmin: -256.0}
+    - {$region: npac, cint: 96, cmax: 384.0, cmin: -384.0}
+    - {$region: nps, cint: 65, cmax: 455.0, cmin: -65.0, scale: exp_scale}
+    - {$region: ortho, cint: 93, cmax: 279.0, cmin: -465.0}
+    - {$region: pacific, cint: 109, cmax: 436.0, cmin: -436.0}
+    - {$region: sam, cint: 88, cmax: 176.0, cmin: -528.0}
+    - {$region: sevseas, cint: 106, cmax: 530.0, cmin: -318.0}
+    - {$region: siberia, cint: 35, cmax: 280.0, cmin: 0.0, scale: exp_scale}
+    - {$region: sps, cint: 48, cmax: 288.0, cmin: -96.0}
+    - {$region: usa, cint: 48, cmax: 240.0, cmin: -144.0}
+
+    v250_attr:
+    - {$region: africa, cint: 2, cmax: 8.0, cmin: -8.0}
+    - {$region: alaska, cint: 2, cmax: 12.0, cmin: -8.0}
+    - {$region: atlantic, cint: 3, cmax: 12.0, cmin: -12.0}
+    - {$region: australia, cint: 1, cmax: 5.0, cmin: -5.0}
+    - {$region: brazil, cint: 2, cmax: 6.0, cmin: -10.0}
+    - {$region: camer, cint: 2, cmax: 8.0, cmin: -10.0}
+    - {$region: carib, cint: 2, cmax: 6.0, cmin: -8.0}
+    - {$region: conus, cint: 3, cmax: 9.0, cmin: -12.0}
+    - {$region: eastasia, cint: 3, cmax: 12.0, cmin: -9.0}
+    - {$region: ensoext, cint: 2, cmax: 8.0, cmin: -10.0}
+    - {$region: enso, cint: 2, cmax: 8.0, cmin: -10.0}
+    - {$region: europe, cint: 3, cmax: 12.0, cmin: -9.0}
+    - {$region: global, cint: 3, cmax: 12.0, cmin: -15.0}
+    - {$region: greenland, cint: 2, cmax: 14.0, cmin: -4.0}
+    - {$region: hawaii, cint: 2, cmax: 4.0, cmin: -10.0}
+    - {$region: indian, cint: 2, cmax: 8.0, cmin: -6.0}
+    - {$region: india, cint: 1, cmax: 6.0, cmin: -4.0}
+    - {$region: indonesia, cint: 1, cmax: 5.0, cmin: -5.0}
+    - {$region: midatl, cint: 1, cmax: 7.0, cmin: -3.0}
+    - {$region: mideast, cint: 2, cmax: 8.0, cmin: -6.0}
+    - {$region: nam, cint: 3, cmax: 9.0, cmin: -15.0}
+    - {$region: nasia, cint: 2, cmax: 8.0, cmin: -10.0}
+    - {$region: natl, cint: 3, cmax: 12.0, cmin: -12.0}
+    - {$region: nepacific, cint: 3, cmax: 9.0, cmin: -15.0}
+    - {$region: npac, cint: 3, cmax: 12.0, cmin: -9.0}
+    - {$region: nps, cint: 3, cmax: 12.0, cmin: -15.0}
+    - {$region: ortho, cint: 3, cmax: 12.0, cmin: -15.0}
+    - {$region: pacific, cint: 3, cmax: 12.0, cmin: -15.0}
+    - {$region: sam, cint: 2, cmax: 6.0, cmin: -10.0}
+    - {$region: sevseas, cint: 3, cmax: 12.0, cmin: -9.0}
+    - {$region: siberia, cint: 3, cmax: 12.0, cmin: -9.0}
+    - {$region: sps, cint: 2, cmax: 6.0, cmin: -6.0}
+    - {$region: usa, cint: 3, cmax: 9.0, cmin: -12.0}
+
+    v500_attr:
+    - {$region: africa, cint: 2, cmax: 6.0, cmin: -8.0}
+    - {$region: alaska, cint: 2, cmax: 8.0, cmin: -6.0}
+    - {$region: atlantic, cint: 2, cmax: 10.0, cmin: -10.0}
+    - {$region: australia, cint: 1.0, cmax: 3.0, cmin: -5.0}
+    - {$region: brazil, cint: 1, cmax: 2.0, cmin: -7.0, scale: log_scale}
+    - {$region: camer, cint: 1.0, cmax: 4.0, cmin: -4.0}
+    - {$region: carib, cint: 0.8, cmax: 4.0, cmin: -2.4}
+    - {$region: conus, cint: 2, cmax: 4.0, cmin: -10.0}
+    - {$region: eastasia, cint: 2, cmax: 6.0, cmin: -8.0}
+    - {$region: ensoext, cint: 2, cmax: 4.0, cmin: -8.0}
+    - {$region: enso, cint: 1, cmax: 4.0, cmin: -6.0}
+    - {$region: europe, cint: 2, cmax: 10.0, cmin: -6.0}
+    - {$region: global, cint: 2, cmax: 10.0, cmin: -10.0}
+    - {$region: greenland, cint: 2, cmax: 10.0, cmin: -2.0}
+    - {$region: hawaii, cint: 0.7, cmax: 2.0999, cmin: -3.5}
+    - {$region: indian, cint: 1, cmax: 4.0, cmin: -7.0}
+    - {$region: india, cint: 1, cmax: 6.0, cmin: -6.0}
+    - {$region: indonesia, cint: 0.5, cmax: 2.0, cmin: -2.0}
+    - {$region: midatl, cint: 0.7, cmax: 3.5, cmin: -2.0999}
+    - {$region: mideast, cint: 2, cmax: 6.0, cmin: -8.0}
+    - {$region: nam, cint: 2, cmax: 8.0, cmin: -12.0}
+    - {$region: nasia, cint: 2, cmax: 6.0, cmin: -8.0}
+    - {$region: natl, cint: 2, cmax: 8.0, cmin: -8.0}
+    - {$region: nepacific, cint: 2, cmax: 8.0, cmin: -10.0}
+    - {$region: npac, cint: 2, cmax: 8.0, cmin: -8.0}
+    - {$region: nps, cint: 2, cmax: 10.0, cmin: -10.0}
+    - {$region: ortho, cint: 2, cmax: 10.0, cmin: -10.0}
+    - {$region: pacific, cint: 2, cmax: 8.0, cmin: -12.0}
+    - {$region: sam, cint: 1, cmax: 4.0, cmin: -7.0}
+    - {$region: sevseas, cint: 2, cmax: 6.0, cmin: -8.0}
+    - {$region: siberia, cint: 2, cmax: 6.0, cmin: -8.0}
+    - {$region: sps, cint: 2, cmax: 8.0, cmin: -6.0}
+    - {$region: usa, cint: 2, cmax: 6.0, cmin: -10.0}
+
+    v850_attr:
+    - {$region: africa, cint: 2, cmax: 12.0, cmin: -8.0}
+    - {$region: alaska, cint: 2, cmax: 8.0, cmin: -6.0}
+    - {$region: atlantic, cint: 2, cmax: 6.0, cmin: -10.0}
+    - {$region: australia, cint: 1, cmax: 4.0, cmin: -4.0}
+    - {$region: brazil, cint: 2, cmax: 6.0, cmin: -6.0}
+    - {$region: camer, cint: 2, cmax: 6.0, cmin: -10.0}
+    - {$region: carib, cint: 2, cmax: 6.0, cmin: -8.0}
+    - {$region: conus, cint: 2, cmax: 8.0, cmin: -6.0}
+    - {$region: eastasia, cint: 2, cmax: 8.0, cmin: -8.0}
+    - {$region: ensoext, cint: 3, cmax: 12.0, cmin: -9.0}
+    - {$region: enso, cint: 2, cmax: 6.0, cmin: -10.0}
+    - {$region: europe, cint: 2, cmax: 6.0, cmin: -10.0}
+    - {$region: global, cint: 4, cmax: 20.0, cmin: -16.0}
+    - {$region: greenland, cint: 2, cmax: 10.0, cmin: -10.0}
+    - {$region: hawaii, cint: 0.8, cmax: 3.2, cmin: -3.2}
+    - {$region: indian, cint: 2, cmax: 12.0, cmin: -8.0}
+    - {$region: india, cint: 3, cmax: 6.0, cmin: -15.0, scale: log_scale}
+    - {$region: indonesia, cint: 2, cmax: 6.0, cmin: -8.0}
+    - {$region: midatl, cint: 0.6, cmax: 2.4, cmin: -1.8}
+    - {$region: mideast, cint: 3, cmax: 9.0, cmin: -15.0}
+    - {$region: nam, cint: 2, cmax: 8.0, cmin: -6.0}
+    - {$region: nasia, cint: 3, cmax: 6.0, cmin: -15.0, scale: log_scale}
+    - {$region: natl, cint: 2, cmax: 6.0, cmin: -10.0}
+    - {$region: nepacific, cint: 2, cmax: 8.0, cmin: -6.0}
+    - {$region: npac, cint: 2, cmax: 8.0, cmin: -10.0}
+    - {$region: nps, cint: 3, cmax: 9.0, cmin: -15.0}
+    - {$region: ortho, cint: 3, cmax: 15.0, cmin: -9.0}
+    - {$region: pacific, cint: 2, cmax: 8.0, cmin: -10.0}
+    - {$region: sam, cint: 2, cmax: 6.0, cmin: -8.0}
+    - {$region: sevseas, cint: 2, cmax: 6.0, cmin: -8.0}
+    - {$region: siberia, cint: 2, cmax: 6.0, cmin: -10.0}
+    - {$region: sps, cint: 4, cmax: 20.0, cmin: -8.0}
+    - {$region: usa, cint: 2, cmax: 8.0, cmin: -6.0}
+
+    vflxqv_attr:
+    - {$region: africa, cint: 68, cmax: 340.0, cmin: -204.0}
+    - {$region: alaska, cint: 17, cmax: 119.0, cmin: -17.0, scale: exp_scale}
+    - {$region: atlantic, cint: 54, cmax: 162.0, cmin: -270.0}
+    - {$region: australia, cint: 28, cmax: 140.0, cmin: -84.0}
+    - {$region: brazil, cint: 49, cmax: 147.0, cmin: -245.0}
+    - {$region: camer, cint: 55, cmax: 165.0, cmin: -275.0}
+    - {$region: carib, cint: 46, cmax: 138.0, cmin: -230.0}
+    - {$region: conus, cint: 37, cmax: 222.0, cmin: -74.0}
+    - {$region: eastasia, cint: 63, cmax: 378.0, cmin: -126.0, scale: exp_scale}
+    - {$region: ensoext, cint: 76, cmax: 380.0, cmin: -228.0}
+    - {$region: enso, cint: 60, cmax: 240.0, cmin: -240.0}
+    - {$region: europe, cint: 34, cmax: 102.0, cmin: -170.0}
+    - {$region: global, cint: 76, cmax: 380.0, cmin: -228.0}
+    - {$region: greenland, cint: 16, cmax: 96.0, cmin: -32.0}
+    - {$region: hawaii, cint: 22, cmax: 110.0, cmin: -88.0}
+    - {$region: indian, cint: 76, cmax: 380.0, cmin: -228.0}
+    - {$region: india, cint: 64, cmax: 384.0, cmin: -128.0, scale: exp_scale}
+    - {$region: indonesia, cint: 60, cmax: 240.0, cmin: -240.0}
+    - {$region: midatl, cint: 16, cmax: 128.0, cmin: 0.0}
+    - {$region: mideast, cint: 64, cmax: 256.0, cmin: -256.0}
+    - {$region: nam, cint: 40, cmax: 200.0, cmin: -120.0}
+    - {$region: nasia, cint: 61, cmax: 366.0, cmin: -122.0, scale: exp_scale}
+    - {$region: natl, cint: 55, cmax: 165.0, cmin: -275.0}
+    - {$region: nepacific, cint: 32, cmax: 128.0, cmin: -128.0}
+    - {$region: npac, cint: 62, cmax: 248.0, cmin: -248.0}
+    - {$region: nps, cint: 44, cmax: 220.0, cmin: -132.0}
+    - {$region: ortho, cint: 55, cmax: 165.0, cmin: -275.0}
+    - {$region: pacific, cint: 62, cmax: 248.0, cmin: -248.0}
+    - {$region: sam, cint: 49, cmax: 147.0, cmin: -245.0}
+    - {$region: sevseas, cint: 76, cmax: 380.0, cmin: -228.0}
+    - {$region: siberia, cint: 24, cmax: 120.0, cmin: -72.0}
+    - {$region: sps, cint: 32, cmax: 96.0, cmin: -160.0}
+    - {$region: usa, cint: 40, cmax: 200.0, cmin: -120.0}
+
+    wspd500_attr:
+    - {$region: africa, cint: 2, cmax: 26.0, cmin: 6.0, scale: exp_scale}
+    - {$region: alaska, cint: 2, cmax: 24.0, cmin: 10.0}
+    - {$region: atlantic, cint: 3, cmax: 33.0, cmin: 6.0, scale: exp_scale}
+    - {$region: australia, cint: 3, cmax: 30.0, cmin: 6.0}
+    - {$region: brazil, cint: 2, cmax: 24.0, cmin: 6.0, scale: exp_scale}
+    - {$region: camer, cint: 2, cmax: 22.0, cmin: 6.0, scale: exp_scale}
+    - {$region: carib, cint: 2, cmax: 18.0, cmin: 6.0, scale: exp_scale}
+    - {$region: conus, cint: 3, cmax: 33.0, cmin: 9.0}
+    - {$region: eastasia, cint: 4, cmax: 36.0, cmin: 8.0, scale: exp_scale}
+    - {$region: ensoext, cint: 3, cmax: 36.0, cmin: 6.0, scale: exp_scale}
+    - {$region: enso, cint: 3, cmax: 36.0, cmin: 6.0, scale: exp_scale}
+    - {$region: europe, cint: 2, cmax: 28.0, cmin: 8.0}
+    - {$region: global, cint: 4, cmax: 36.0, cmin: 8.0, scale: exp_scale}
+    - {$region: greenland, cint: 2, cmax: 24.0, cmin: 10.0, scale: exp_scale}
+    - {$region: hawaii, cint: 3, cmax: 27.0, cmin: 6.0, scale: exp_scale}
+    - {$region: indian, cint: 3, cmax: 33.0, cmin: 6.0, scale: exp_scale}
+    - {$region: india, cint: 2, cmax: 24.0, cmin: 6.0, scale: exp_scale}
+    - {$region: indonesia, cint: 0.8, cmax: 11.2, cmin: 4.8, scale: exp_scale}
+    - {$region: midatl, cint: 3, cmax: 30.0, cmin: 9.0}
+    - {$region: mideast, cint: 2, cmax: 24.0, cmin: 6.0, scale: exp_scale}
+    - {$region: nam, cint: 3, cmax: 33.0, cmin: 9.0}
+    - {$region: nasia, cint: 2, cmax: 26.0, cmin: 6.0}
+    - {$region: natl, cint: 3, cmax: 33.0, cmin: 6.0, scale: exp_scale}
+    - {$region: nepacific, cint: 2, cmax: 28.0, cmin: 8.0}
+    - {$region: npac, cint: 4, cmax: 36.0, cmin: 8.0, scale: exp_scale}
+    - {$region: nps, cint: 4, cmax: 36.0, cmin: 8.0, scale: exp_scale}
+    - {$region: ortho, cint: 3, cmax: 33.0, cmin: 6.0, scale: exp_scale}
+    - {$region: pacific, cint: 4, cmax: 36.0, cmin: 8.0, scale: exp_scale}
+    - {$region: sam, cint: 2, cmax: 26.0, cmin: 6.0}
+    - {$region: sevseas, cint: 4, cmax: 36.0, cmin: 8.0, scale: exp_scale}
+    - {$region: siberia, cint: 2, cmax: 30.0, cmin: 10.0, scale: exp_scale}
+    - {$region: sps, cint: 3, cmax: 30.0, cmin: 6.0}
+    - {$region: usa, cint: 3, cmax: 30.0, cmin: 9.0}
+
+    wspd850_attr:
+    - {$region: africa, cint: 2, cmax: 20.0, cmin: 4.0, scale: exp_scale}
+    - {$region: alaska, cint: 1, cmax: 15.0, cmin: 3.0}
+    - {$region: atlantic, cint: 2, cmax: 18.0, cmin: 2.0}
+    - {$region: australia, cint: 2, cmax: 18.0, cmin: 6.0, scale: exp_scale}
+    - {$region: brazil, cint: 1, cmax: 13.0, cmin: 2.0}
+    - {$region: camer, cint: 1, cmax: 13.0, cmin: 2.0}
+    - {$region: carib, cint: 1, cmax: 13.0, cmin: 3.0}
+    - {$region: conus, cint: 2, cmax: 14.0, cmin: 2.0}
+    - {$region: eastasia, cint: 2, cmax: 14.0, cmin: 2.0}
+    - {$region: ensoext, cint: 2, cmax: 20.0, cmin: 2.0, scale: exp_scale}
+    - {$region: enso, cint: 1, cmax: 13.0, cmin: 2.0}
+    - {$region: europe, cint: 2, cmax: 18.0, cmin: 2.0}
+    - {$region: global, cint: 3, cmax: 24.0, cmin: 3.0, scale: exp_scale}
+    - {$region: greenland, cint: 2, cmax: 18.0, cmin: 4.0}
+    - {$region: hawaii, cint: 1, cmax: 13.0, cmin: 3.0}
+    - {$region: indian, cint: 2, cmax: 20.0, cmin: 4.0}
+    - {$region: india, cint: 2, cmax: 20.0, cmin: 4.0, scale: exp_scale}
+    - {$region: indonesia, cint: 1, cmax: 13.0, cmin: 2.0}
+    - {$region: midatl, cint: 1, cmax: 14.0, cmin: 5.0}
+    - {$region: mideast, cint: 2, cmax: 20.0, cmin: 4.0, scale: exp_scale}
+    - {$region: nam, cint: 2, cmax: 16.0, cmin: 2.0}
+    - {$region: nasia, cint: 2, cmax: 16.0, cmin: 2.0, scale: exp_scale}
+    - {$region: natl, cint: 2, cmax: 18.0, cmin: 2.0}
+    - {$region: nepacific, cint: 2, cmax: 16.0, cmin: 2.0}
+    - {$region: npac, cint: 2, cmax: 16.0, cmin: 2.0}
+    - {$region: nps, cint: 2, cmax: 18.0, cmin: 2.0}
+    - {$region: ortho, cint: 2, cmax: 20.0, cmin: 2.0}
+    - {$region: pacific, cint: 2, cmax: 18.0, cmin: 2.0}
+    - {$region: sam, cint: 2, cmax: 18.0, cmin: 2.0}
+    - {$region: sevseas, cint: 2, cmax: 18.0, cmin: 2.0, scale: exp_scale}
+    - {$region: siberia, cint: 2, cmax: 16.0, cmin: 2.0}
+    - {$region: sps, cint: 3, cmax: 24.0, cmin: 3.0}
+    - {$region: usa, cint: 2, cmax: 14.0, cmin: 2.0}
+
+    wspd200_attr:
+    - {$region: africa, cint: 6, cmax: 54.0, cmin: 12.0, scale: exp_scale}
+    - {$region: alaska, cint: 3, cmax: 36.0, cmin: 12.0, scale: exp_scale}
+    - {$region: atlantic, cint: 6, cmax: 54.0, cmin: 12.0, scale: exp_scale}
+    - {$region: australia, cint: 5, cmax: 55.0, cmin: 10.0}
+    - {$region: brazil, cint: 4, cmax: 40.0, cmin: 8.0}
+    - {$region: camer, cint: 4, cmax: 44.0, cmin: 12.0, scale: exp_scale}
+    - {$region: carib, cint: 4, cmax: 36.0, cmin: 8.0, scale: exp_scale}
+    - {$region: conus, cint: 4, cmax: 48.0, cmin: 12.0}
+    - {$region: eastasia, cint: 7, cmax: 70.0, cmin: 14.0, scale: exp_scale}
+    - {$region: ensoext, cint: 7, cmax: 70.0, cmin: 14.0, scale: exp_scale}
+    - {$region: enso, cint: 7, cmax: 70.0, cmin: 14.0, scale: exp_scale}
+    - {$region: europe, cint: 5, cmax: 55.0, cmin: 15.0, scale: exp_scale}
+    - {$region: global, cint: 8, cmax: 72.0, cmin: 8.0, scale: exp_scale}
+    - {$region: greenland, cint: 3, cmax: 33.0, cmin: 9.0, scale: exp_scale}
+    - {$region: hawaii, cint: 5, cmax: 50.0, cmin: 10.0, scale: exp_scale}
+    - {$region: indian, cint: 6, cmax: 60.0, cmin: 12.0, scale: exp_scale}
+    - {$region: india, cint: 5, cmax: 55.0, cmin: 10.0, scale: exp_scale}
+    - {$region: indonesia, cint: 2, cmax: 20.0, cmin: 8.0, scale: exp_scale}
+    - {$region: midatl, cint: 4, cmax: 48.0, cmin: 16.0}
+    - {$region: mideast, cint: 6, cmax: 54.0, cmin: 12.0}
+    - {$region: nam, cint: 4, cmax: 48.0, cmin: 12.0}
+    - {$region: nasia, cint: 6, cmax: 60.0, cmin: 12.0}
+    - {$region: natl, cint: 5, cmax: 50.0, cmin: 10.0, scale: exp_scale}
+    - {$region: nepacific, cint: 4, cmax: 48.0, cmin: 12.0}
+    - {$region: npac, cint: 7, cmax: 70.0, cmin: 14.0, scale: exp_scale}
+    - {$region: nps, cint: 7, cmax: 70.0, cmin: 14.0, scale: exp_scale}
+    - {$region: ortho, cint: 5, cmax: 50.0, cmin: 10.0, scale: exp_scale}
+    - {$region: pacific, cint: 7, cmax: 70.0, cmin: 14.0, scale: exp_scale}
+    - {$region: sam, cint: 4, cmax: 40.0, cmin: 8.0}
+    - {$region: sevseas, cint: 7, cmax: 70.0, cmin: 14.0, scale: exp_scale}
+    - {$region: siberia, cint: 5, cmax: 50.0, cmin: 15.0, scale: exp_scale}
+    - {$region: sps, cint: 6, cmax: 54.0, cmin: 6.0}
+    - {$region: usa, cint: 4, cmax: 48.0, cmin: 12.0}
+

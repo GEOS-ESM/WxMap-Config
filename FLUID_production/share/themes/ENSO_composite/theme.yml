@@ -1,0 +1,1363 @@
+layout1: &LAYOUT1
+# geometry: 500x375
+  geometry: 490x367
+  scale: 1.8
+  tight: 1
+  bbox: 0 70 1024 730
+  no_title: 1
+  no_label: 1
+  no_logo: 1
+# no_cbar: 1
+  shape: 0
+
+defs:
+  ENSO_composite:
+    ref_date: 1980-12-01
+
+alpha1: &ALPHA1
+  - 0.0 0.0 0.0
+  - 0.1 1.0 1.0
+  - 1.0 1.0 1.0
+
+theme:  
+        
+  plot: 
+
+    u500_all:
+      long_name: U500
+      levels: [0]
+      header: $model
+      title: '500 mb Zonal Wind (m/s)'
+      xlabel: $tm_string
+      layout: *LAYOUT1
+      panels:
+        - {field: u500_full, pos: 11, label: Mean}
+        - {field: u500_anom, pos: 21, label: Anomaly}
+        - {field: u500_diff, pos: 12, label: $model_name minus Neutral}
+        - {field: u500_std,  pos: 22, label: Std Dev}
+
+    u500_full:
+      long_name: U500
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] 500 mb Zonal Wind (m/s)'
+      shaded:
+        expr: full(e=8)
+        cbar: Rainbow
+        cdict: u500_attr
+
+    u500_anom:
+      long_name: U500 Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] 500 mb Zonal Wind (m/s)'
+      shaded:
+        expr: anom(e=8)
+        cdict: u500_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=8))
+      sigdash:
+        expr: abs(ttest(e=8))
+
+    u500_std:
+      long_name: U500 Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] 500 mb Zonal Wind (m/s)'
+      shaded:
+        expr: stdc(e=8)
+        cbar: Blues
+        cdict: u500_std_attr
+
+    u500_diff:
+      long_name: U500 Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] 500 mb Zonal Wind (m/s)'
+      shaded:
+        expr: full(e=8)-full.M2NEUT.none(e=8)
+        cdict: u500_anom_attr
+
+    u850_all: 
+      long_name: U850
+      levels: [0]
+      header: $model
+      title: '850 mb Zonal Wind (m/s)'
+      xlabel: $tm_string
+      layout: *LAYOUT1
+      panels:
+        - {field: u850_full, pos: 11, label: Mean}
+        - {field: u850_anom, pos: 21, label: Anomaly}
+        - {field: u850_diff, pos: 12, label: $model_name minus Neutral}
+        - {field: u850_std,  pos: 22, label: Std Dev}
+
+    u850_full:
+      long_name: U850
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] 850 mb Zonal Wind (m/s)'
+      shaded:
+        expr: full(e=7)
+        cbar: Rainbow
+        cdict: u850_attr
+
+    u850_anom:
+      long_name: U850 Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] 850 mb Zonal Wind (m/s)'
+      shaded:
+        expr: anom(e=7)
+        cdict: u850_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=7))
+      sigdash:
+        expr: abs(ttest(e=7))
+
+    u850_std:
+      long_name: U850 Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] 850 mb Zonal Wind (m/s)'
+      shaded:
+        expr: stdc(e=7)
+        cbar: Blues
+        cdict: u850_std_attr
+
+    u850_diff:
+      long_name: U850 Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] 850 mb Zonal Wind (m/s)'
+      shaded:
+        expr: full(e=7)-full.M2NEUT.none(e=7)
+        cdict: u850_anom_attr
+
+    u250_full:
+      long_name: U250
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] 250 mb Zonal Wind (m/s)'
+      shaded:
+        expr: full(e=9)
+        cbar: Rainbow
+        cdict: u250_attr
+
+    u250_anom:
+      long_name: U250 Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] 250 mb Zonal Wind (m/s)'
+      shaded:
+        expr: anom(e=9)
+        cdict: u250_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=9))
+      sigdash:
+        expr: abs(ttest(e=9))
+
+    u250_std:
+      long_name: U250 Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] 250 mb Zonal Wind (m/s)'
+      shaded:
+        expr: stdc(e=9)
+        cbar: Blues
+        cdict: u250_std_attr
+
+    u250_diff:
+      long_name: U250 Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] 250 mb Zonal Wind (m/s)'
+      shaded:
+        expr: full(e=9)-full.M2NEUT.none(e=9)
+        cdict: u250_anom_attr
+
+    v850_full:
+      long_name: V850
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] 850 mb Meridional Wind (m/s)'
+      shaded:
+        expr: full(e=10)
+        cbar: Rainbow
+        cdict: v850_attr
+
+    v850_anom:
+      long_name: V850 Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] 850 mb Meridional Wind (m/s)'
+      shaded:
+        expr: anom(e=10)
+        cdict: v850_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=10))
+      sigdash:
+        expr: abs(ttest(e=10))
+
+    v850_std:
+      long_name: V850 Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] 850 mb Meridional Wind (m/s)'
+      shaded:
+        expr: stdc(e=10)
+        cbar: Blues
+        cdict: v850_std_attr
+
+    v850_diff:
+      long_name: V850 Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] 850 mb Meridional Wind (m/s)'
+      shaded:
+        expr: full(e=10)-full.M2NEUT.none(e=10)
+        cdict: v850_anom_attr
+
+    v500_full:
+      long_name: V500
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] 500 mb Meridional Wind (m/s)'
+      shaded:
+        expr: full(e=11)
+        cbar: Rainbow
+        cdict: v500_attr
+
+    v500_anom:
+      long_name: V500 Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] 500 mb Meridional Wind (m/s)'
+      shaded:
+        expr: anom(e=11)
+        cdict: v500_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=11))
+      sigdash:
+        expr: abs(ttest(e=11))
+
+    v500_std:
+      long_name: V500 Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] 500 mb Meridional Wind (m/s)'
+      shaded:
+        expr: stdc(e=11)
+        cbar: Blues
+        cdict: v500_std_attr
+
+    v500_diff:
+      long_name: V500 Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] 500 mb Meridional Wind (m/s)'
+      shaded:
+        expr: full(e=11)-full.M2NEUT.none(e=11)
+        cdict: v500_anom_attr
+
+    v250_full:
+      long_name: V250
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] 250 mb Meridional Wind (m/s)'
+      shaded:
+        expr: full(e=12)
+        cbar: Rainbow
+        cdict: v250_attr
+
+    v250_anom:
+      long_name: V250 Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] 250 mb Meridional Wind (m/s)'
+      shaded:
+        expr: anom(e=12)
+        cdict: v250_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=12))
+      sigdash:
+        expr: abs(ttest(e=12))
+
+    v250_std:
+      long_name: V250 Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] 250 mb Meridional Wind (m/s)'
+      shaded:
+        expr: stdc(e=12)
+        cbar: Blues
+        cdict: v250_std_attr
+
+    v250_diff:
+      long_name: V250 Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] 250 mb Meridional Wind (m/s)'
+      shaded:
+        expr: full(e=12)-full.M2NEUT.none(e=12)
+        cdict: v250_anom_attr
+
+    wspd850_full:
+      long_name: WSPD850
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] 850 mb Wind Speed (m/s)'
+      shaded:
+        expr: full(e=13)
+        cbar: Rainbow
+        cdict: wspd850_attr
+
+    wspd850_anom:
+      long_name: WSPD850 Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] 850 mb Wind Speed (m/s)'
+      shaded:
+        expr: anom(e=13)
+        cdict: wspd850_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=13))
+      sigdash:
+        expr: abs(ttest(e=13))
+
+    wspd850_std:
+      long_name: WSPD850 Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] 850 mb Wind Speed (m/s)'
+      shaded:
+        expr: stdc(e=13)
+        cbar: Blues
+        cdict: wspd850_std_attr
+
+    wspd850_diff:
+      long_name: WSPD850 Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] 850 mb Wind Speed (m/s)'
+      shaded:
+        expr: full(e=13)-full.M2NEUT.none(e=13)
+        cdict: wspd850_anom_attr
+
+    wspd500_full:
+      long_name: WSPD500
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] 500 mb Wind Speed (m/s)'
+      shaded:
+        expr: full(e=14)
+        cbar: Rainbow
+        cdict: wspd500_attr
+
+    wspd500_anom:
+      long_name: WSPD500 Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] 500 mb Wind Speed (m/s)'
+      shaded:
+        expr: anom(e=14)
+        cdict: wspd500_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=14))
+      sigdash:
+        expr: abs(ttest(e=14))
+
+    wspd500_std:
+      long_name: WSPD500 Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] 500 mb Wind Speed (m/s)'
+      shaded:
+        expr: stdc(e=14)
+        cbar: Blues
+        cdict: wspd500_std_attr
+
+    wspd500_diff:
+      long_name: WSPD500 Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] 500 mb Wind Speed (m/s)'
+      shaded:
+        expr: full(e=14)-full.M2NEUT.none(e=14)
+        cdict: wspd500_anom_attr
+
+    wspd200_full:
+      long_name: WSPD200
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] 200 mb Wind Speed (m/s)'
+      shaded:
+        expr: full(e=15)
+        cbar: Rainbow
+        cdict: wspd200_attr
+
+    wspd200_anom:
+      long_name: WSPD200 Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] 200 mb Wind Speed (m/s)'
+      shaded:
+        expr: anom(e=15)
+        cdict: wspd200_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=15))
+      sigdash:
+        expr: abs(ttest(e=15))
+
+    wspd200_std:
+      long_name: WSPD200 Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] 200 mb Wind Speed (m/s)'
+      shaded:
+        expr: stdc(e=15)
+        cbar: Blues
+        cdict: wspd200_std_attr
+
+    wspd200_diff:
+      long_name: WSPD200 Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] 200 mb Wind Speed (m/s)'
+      shaded:
+        expr: full(e=15)-full.M2NEUT.none(e=15)
+        cdict: wspd200_anom_attr
+
+    uflxqv_full:
+      long_name: UflxQv
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] Eastward Flux of Atmospheric Water Vapor (kg m-1 s-1)'
+      shaded:
+        expr: full(e=16)
+        cbar: Rainbow
+        cdict: uflxqv_attr
+
+    uflxqv_anom:
+      long_name: UflxQv Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] Eastward Flux of Atmospheric Water Vapor (kg m-1 s-1)'
+      shaded:
+        expr: anom(e=16)
+        cdict: uflxqv_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=16))
+      sigdash:
+        expr: abs(ttest(e=16))
+
+    uflxqv_std:
+      long_name: UflxQv Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] Eastward Flux of Atmospheric Water Vapor (kg m-1 s-1)'
+      shaded:
+        expr: stdc(e=16)
+        cbar: Blues
+        cdict: uflxqv_std_attr
+
+    uflxqv_diff:
+      long_name: UflxQv Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] Eastward Flux of Atmospheric Water Vapor (kg m-1 s-1)'
+      shaded:
+        expr: full(e=16)-full.M2NEUT.none(e=16)
+        cdict: uflxqv_anom_attr
+
+    vflxqv_full:
+      long_name: VflxQv
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] Northward Flux of Atmospheric Water Vapor (kg m-1 s-1)'
+      shaded:
+        expr: full(e=17)
+        cbar: Rainbow
+        cdict: vflxqv_attr
+
+    vflxqv_anom:
+      long_name: VflxQv Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] Northward Flux of Atmospheric Water Vapor (kg m-1 s-1)'
+      shaded:
+        expr: anom(e=17)
+        cdict: vflxqv_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=17))
+      sigdash:
+        expr: abs(ttest(e=17))
+
+    vflxqv_std:
+      long_name: VflxQv Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] Northward Flux of Atmospheric Water Vapor (kg m-1 s-1)'
+      shaded:
+        expr: stdc(e=17)
+        cbar: Blues
+        cdict: vflxqv_std_attr
+
+    vflxqv_diff:
+      long_name: VflxQv Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] Northward Flux of Atmospheric Water Vapor (kg m-1 s-1)'
+      shaded:
+        expr: full(e=17)-full.M2NEUT.none(e=17)
+        cdict: vflxqv_anom_attr
+
+    ivt_full:
+      long_name: IVT
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] Integrated Water Vapor Transport (kg m-1 s-1)'
+      shaded:
+        expr: full(e=18)
+        cbar: Rainbow
+        cdict: ivt_attr
+
+    ivt_anom:
+      long_name: IVT Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] Integrated Water Vapor Transport (kg m-1 s-1)'
+      shaded:
+        expr: anom(e=18)
+        cdict: ivt_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=18))
+      sigdash:
+        expr: abs(ttest(e=18))
+
+    ivt_std:
+      long_name: IVT Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] Integrated Water Vapor Transport (kg m-1 s-1)'
+      shaded:
+        expr: stdc(e=18)
+        cbar: Blues
+        cdict: ivt_std_attr
+
+    ivt_diff:
+      long_name: IVT Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] Integrated Water Vapor Transport (kg m-1 s-1)'
+      shaded:
+        expr: full(e=18)-full.M2NEUT.none(e=18)
+        cdict: ivt_anom_attr
+
+    swgcre_full:
+      long_name: SWgCRE
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] Surface Incoming Shortwave Flux Assuming Clear Sky (W m-2)'
+      shaded:
+        expr: full(e=19)
+        cbar: Rainbow
+        cdict: swgcre_attr
+
+    swgcre_anom:
+      long_name: SWgCRE Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] Surface Incoming Shortwave Flux Assuming Clear Sky (W m-2)'
+      shaded:
+        expr: anom(e=19)
+        cdict: swgcre_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=19))
+      sigdash:
+        expr: abs(ttest(e=19))
+
+    swgcre_std:
+      long_name: SWgCRE Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] Surface Incoming Shortwave Flux Assuming Clear Sky (W m-2)'
+      shaded:
+        expr: stdc(e=19)
+        cbar: Blues
+        cdict: swgcre_std_attr
+
+    swgcre_diff:
+      long_name: SWgCRE Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] Surface Incoming Shortwave Flux Assuming Clear Sky (W m-2)'
+      shaded:
+        expr: full(e=19)-full.M2NEUT.none(e=19)
+        cdict: swgcre_anom_attr
+
+    tqv_full:
+      long_name: TQV
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] Total Precipitable Water Vapor (kg m-2)'
+      shaded:
+        expr: full(e=20)
+        cbar: Rainbow
+        cdict: tqv_attr
+
+    tqv_anom:
+      long_name: TQV Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] Total Precipitable Water Vapor (kg m-2)'
+      shaded:
+        expr: anom(e=20)
+        cdict: tqv_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=20))
+      sigdash:
+        expr: abs(ttest(e=20))
+
+    tqv_std:
+      long_name: TQV Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] Total Precipitable Water Vapor (kg m-2)'
+      shaded:
+        expr: stdc(e=20)
+        cbar: Blues
+        cdict: tqv_std_attr
+
+    tqv_diff:
+      long_name: TQV Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] Total Precipitable Water Vapor (kg m-2)'
+      shaded:
+        expr: full(e=20)-full.M2NEUT.none(e=20)
+        cdict: tqv_anom_attr
+
+    omega500_full:
+      long_name: OMEGA500
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] Vertical Pressure Velocity (Pa s-1)'
+      shaded:
+        expr: full(e=21)
+        cbar: Rainbow
+        cdict: omega500_attr
+
+    omega500_anom:
+      long_name: OMEGA500 Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] Vertical Pressure Velocity (Pa s-1)'
+      shaded:
+        expr: anom(e=21)
+        cdict: omega500_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=21))
+      sigdash:
+        expr: abs(ttest(e=21))
+
+    omega500_std:
+      long_name: OMEGA500 Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] Vertical Pressure Velocity (Pa s-1)'
+      shaded:
+        expr: stdc(e=21)
+        cbar: Blues
+        cdict: omega500_std_attr
+
+    omega500_diff:
+      long_name: OMEGA500 Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] Vertical Pressure Velocity (Pa s-1)'
+      shaded:
+        expr: full(e=21)-full.M2NEUT.none(e=21)
+        cdict: omega500_anom_attr
+
+    ocembb_full:
+      long_name: OCEMBB
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] Organic Carbon Biomass Burning Emissions (kg m-2 s-1)'
+      shaded:
+        expr: full(e=22)
+        cbar: Rainbow
+        cdict: ocembb_attr
+        alpha: *ALPHA1
+
+    ocembb_anom:
+      long_name: OCEMBB Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] Organic Carbon Biomass Burning Emissions (kg m-2 s-1)'
+      shaded:
+        expr: anom(e=22)
+        cdict: ocembb_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=22))
+      sigdash:
+        expr: abs(ttest(e=22))
+
+    ocembb_std:
+      long_name: OCEMBB Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] Organic Carbon Biomass Burning Emissions (kg m-2 s-1)'
+      shaded:
+        expr: stdc(e=22)
+        cbar: Blues
+        cdict: ocembb_std_attr
+
+    ocembb_diff:
+      long_name: OCEMBB Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] Organic Carbon Biomass Burning Emissions (kg m-2 s-1)'
+      shaded:
+        expr: (full(e=22)-full.M2NEUT.none(e=22))
+        cdict: ocembb_anom_attr
+
+    t2mmin_full:
+      long_name: T2Mmin
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] Minimum 2-meter Temperature (`ao`nC)'
+      shaded:
+        expr: full(e=23)-273.15
+        cbar: Rainbow
+        cdict: t2mmin_attr
+
+    t2mmin_anom:
+      long_name: T2Mmin Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] Minimum 2-meter Temperature (`ao`nC)'
+      shaded:
+        expr: anom(e=23)
+        cdict: t2mmin_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=23))
+      sigdash:
+        expr: abs(ttest(e=23))
+
+    t2mmin_std:
+      long_name: T2Mmin Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] Minimum 2-meter Temperature (`ao`nC)'
+      shaded:
+        expr: stdc(e=23)
+        cbar: Blues
+        cdict: t2mmin_std_attr
+
+    t2mmin_diff:
+      long_name: T2Mmin Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] Minimum 2-meter Temperature (`ao`nC)'
+      shaded:
+        expr: full(e=23)-full.M2NEUT.none(e=23)
+        cdict: t2mmin_anom_attr
+
+    t2mmax_full:
+      long_name: T2Mmax
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] Maximum 2-meter Temperature (`ao`nC)'
+      shaded:
+        expr: full(e=24)-273.15
+        cbar: Rainbow
+        cdict: t2mmax_attr
+
+    t2mmax_anom:
+      long_name: T2Mmax Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] Maximum 2-meter Temperature (`ao`nC)'
+      shaded:
+        expr: anom(e=24)
+        cdict: t2mmax_anom_attr
+      sigsolid:
+        expr: abs(ttest(e=24))
+      sigdash:
+        expr: abs(ttest(e=24))
+
+    t2mmax_std:
+      long_name: T2Mmax Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] Maximum 2-meter Temperature (`ao`nC)'
+      shaded:
+        expr: stdc(e=24)
+        cbar: Blues
+        cdict: t2mmax_std_attr
+
+    t2mmax_diff:
+      long_name: T2Mmax Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] Maximum 2-meter Temperature (`ao`nC)'
+      shaded:
+        expr: full(e=24)-full.M2NEUT.none(e=24)
+        cdict: t2mmax_anom_attr
+
+    ts_all:
+      long_name: TS
+      levels: [0]
+      header: $model
+      title: 'Surface Temperature (`ao`nC)'
+      xlabel: $tm_string
+      layout: *LAYOUT1
+      panels:
+        - {field: ts_full, pos: 11, label: Mean}
+        - {field: ts_anom, pos: 21, label: Anomaly}
+        - {field: ts_diff, pos: 12, label: $model_name minus Neutral}
+        - {field: ts_std,  pos: 22, label: Std Dev}
+        
+    t2m_all:
+      long_name: T2M
+      levels: [0]
+      header: $model
+      title: 'Temperature at 2-meters (`ao`nC)'
+      xlabel: $tm_string
+      layout: *LAYOUT1
+      panels:
+        - {field: t2m_full, pos: 11, label: Mean}
+        - {field: t2m_anom, pos: 21, label: Anomaly}
+        - {field: t2m_diff, pos: 12, label: $model_name minus Neutral}
+        - {field: t2m_std,  pos: 22, label: Std Dev}
+
+    h850_all:
+      long_name: H850
+      levels: [0]
+      header: $model
+      title: '850 mb Heights (m)'
+      xlabel: $tm_string
+      layout: *LAYOUT1
+      panels:
+        - {field: h850_full, pos: 11, label: Mean}
+        - {field: h850_anom, pos: 21, label: Anomaly}
+        - {field: h850_diff, pos: 12, label: $model_name minus Neutral}
+        - {field: h850_std,  pos: 22, label: Std Dev}
+
+    u850_all:
+      long_name: U850
+      levels: [0]
+      header: $model
+      title: '850 mb Zonal Wind (m)'
+      xlabel: $tm_string
+      layout: *LAYOUT1
+      panels:
+        - {field: u850_full, pos: 11, label: Mean}
+        - {field: u850_anom, pos: 21, label: Anomaly}
+        - {field: u850_diff, pos: 12, label: $model_name minus Neutral}
+        - {field: u850_std,  pos: 22, label: Std Dev}
+
+    prectot_all:
+      long_name: Precip
+      levels: [0]
+      header: $model
+      title: 'Precipitation Rate (mm/day)'
+      xlabel: $tm_string
+      layout: *LAYOUT1
+      panels:
+        - {field: prectot_full, pos: 11, label: Mean}
+        - {field: prectot_anom, pos: 21, label: Anomaly}
+        - {field: prectot_diff, pos: 12, label: $model_name minus Neutral}
+        - {field: prectot_std,  pos: 22, label: Std Dev}
+
+    h850_full:
+      long_name: H850
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] 850 mb Heights (m)'
+      shaded:
+        expr: full(e=4)
+        cbar: Rainbow
+        cdict: h850_attr
+        cmin: 0
+        cmax: 20
+        cint: 2
+
+    h850_anom:
+      long_name: H850 Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] 850 mb Heights (m)'
+      shaded:
+        expr: anom(e=4)
+        cdict: h850_anom_attr
+        cmin: -10
+        cmax: 10
+        cint: 2
+      sigsolid:
+        expr: abs(ttest(e=4))
+      sigdash:
+        expr: abs(ttest(e=4))
+
+    h850_std:
+      long_name: H850 Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] 850 mb Heights (m)'
+      shaded:
+        expr: stdc(e=4)
+        cbar: Blues
+        cdict: h850_std_attr
+        cmin: 0
+        cmax: 1
+        cint: 0.1
+
+    h850_ttest:
+      long_name: H850 T-test
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[T-test] 850 mb Heights (m)'
+      shaded:
+        expr: abs(ttest(e=4))
+        cdict:
+        cmin: -2
+        cmax: 2
+        cint: 0.4
+      sigsolid:
+        expr: abs(ttest(e=4))
+      sigdash:
+        expr: abs(ttest(e=4))
+
+    h850_diff:
+      long_name: H850 Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] 850 mb Heights (m)'
+      shaded:
+        expr: full(e=4)-full.M2NEUT.none(e=4)
+        cdict: h850_anom_attr
+        cmin: -10
+        cmax: 10
+        cint: 2
+
+    h500_all:
+      long_name: H500
+      levels: [0]
+      header: $model
+      title: '500 mb Heights (m)'
+      xlabel: $tm_string
+      layout: *LAYOUT1
+      panels:
+        - {field: h500_full, pos: 11, label: Mean}
+        - {field: h500_anom, pos: 21, label: Anomaly}
+        - {field: h500_diff, pos: 12, label: $model_name minus Neutral}
+        - {field: h500_std,  pos: 22, label: Std Dev}
+
+    h250_all:
+      long_name: H250
+      levels: [0]
+      header: $model
+      title: '250 mb Heights (m)'
+      xlabel: $tm_string
+      layout: *LAYOUT1
+      panels:
+        - {field: h250_full, pos: 11, label: Mean}
+        - {field: h250_anom, pos: 21, label: Anomaly}
+        - {field: h250_diff, pos: 12, label: $model_name minus Neutral}
+        - {field: h250_std,  pos: 22, label: Std Dev}
+
+    h250_full:
+      long_name: H250
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] 250 mb Heights (m)'
+      shaded:
+        expr: full(e=6)
+        cbar: Rainbow
+        cdict: h250_attr
+        cmin: 0
+        cmax: 20
+        cint: 2
+
+    h250_anom:
+      long_name: H250 Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] 250 mb Heights (m)'
+      shaded:
+        expr: anom(e=6)
+        cdict: h250_anom_attr
+        cmin: -10
+        cmax: 10
+        cint: 2
+      sigsolid:
+        expr: abs(ttest(e=6))
+      sigdash:
+        expr: abs(ttest(e=6))
+
+    h250_std:
+      long_name: H250 Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] 250 mb Heights (m)'
+      shaded:
+        expr: stdc(e=6)
+        cbar: Blues
+        cdict: h250_std_attr
+        cmin: 0
+        cmax: 1
+        cint: 0.1
+
+    h250_ttest:
+      long_name: H250 T-test
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[T-test] 250 mb Heights (m)'
+      shaded:
+        expr: abs(ttest(e=6))
+        cdict:
+        cmin: -2
+        cmax: 2
+        cint: 0.4
+      sigsolid:
+        expr: abs(ttest(e=6))
+      sigdash:
+        expr: abs(ttest(e=6))
+
+    h250_diff:
+      long_name: H250 Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] 250 mb Heights (m)'
+      shaded:
+        expr: full(e=6)-full.M2NEUT.none(e=6)
+        cdict: h250_anom_attr
+        cmin: -10
+        cmax: 10
+        cint: 2
+
+    h500_full:
+      long_name: H500 
+      levels: [0]
+      layers: [shaded] 
+      title: '[Mean] 500 mb Heights (m)'
+      shaded:
+        expr: full(e=5)
+        cbar: Rainbow
+        cdict: h500_attr
+        cmin: 0
+        cmax: 20
+        cint: 2
+
+    h500_anom:
+      long_name: H500 Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] 500 mb Heights (m)'
+      shaded:
+        expr: anom(e=5)
+        cdict: h500_anom_attr
+        cmin: -10
+        cmax: 10
+        cint: 2
+      sigsolid:
+        expr: abs(ttest(e=5))
+      sigdash:
+        expr: abs(ttest(e=5))
+
+    h500_std:
+      long_name: H500 Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] 500 mb Heights (m)'
+      shaded:
+        expr: stdc(e=5)
+        cbar: Blues
+        cdict: h500_std_attr
+        cmin: 0
+        cmax: 1
+        cint: 0.1
+
+    h500_ttest:
+      long_name: H500 T-test
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[T-test] 500 mb Heights (m)'
+      shaded:
+        expr: abs(ttest(e=5))
+        cdict:
+        cmin: -2
+        cmax: 2
+        cint: 0.4
+      sigsolid:
+        expr: abs(ttest(e=5))
+      sigdash:
+        expr: abs(ttest(e=5))
+
+    h500_diff:
+      long_name: H500 Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] 500 mb Heights (m)'
+      shaded:
+        expr: full(e=5)-full.M2NEUT.none(e=5)
+        cdict: h500_anom_attr
+        cmin: -10
+        cmax: 10
+        cint: 2
+
+    prectot_full:
+      long_name: Precip
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] Precipitation Rate (mm/day)'
+      shaded:
+        expr: full(e=3)
+        cbar: MeanPrecip
+        cdict: prectot_attr
+        cmin: 0
+        cmax: 20
+        cint: 2
+
+    prectot_anom:
+      long_name: Precip Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] Precipitation Rate (mm/day)'
+      shaded:
+        expr: anom(e=3)
+        cbar: BrnWGrn
+        cdict: prectot_anom_attr
+        cmin: -10
+        cmax: 10
+        cint: 2
+      sigsolid:
+        expr: abs(ttest(e=3))
+      sigdash:
+        expr: abs(ttest(e=3))
+
+    prectot_std:
+      long_name: Precip Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] Precipitation Rate (mm/day)'
+      shaded:
+        expr: stdc(e=3)
+        cbar: Blues
+        cdict: prectot_std_attr
+        cmin: 0
+        cmax: 1
+        cint: 0.1
+
+    prectot_ttest:
+      long_name: Precip T-test
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[T-test] Precipitation Rate (mm/day)'
+      shaded:
+        expr: abs(ttest(e=3))
+        cdict:
+        cmin: -2
+        cmax: 2
+        cint: 0.4
+      sigsolid:
+        expr: abs(ttest(e=3))
+      sigdash:
+        expr: abs(ttest(e=3))
+
+    prectot_diff:
+      long_name: Precip Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] Precipitation Rate (mm/day)'
+      shaded:
+        expr: full(e=3)-full.M2NEUT.none(e=3)
+        cdict: prectot_anom_attr
+        cbar: BrnWGrn
+        cmin: -10
+        cmax: 10
+        cint: 2
+
+    ts_full:
+      long_name: TSURF
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] Surface Temperature (`ao`nC)'
+      shaded:
+        expr: full(e=1)-273.15
+        cbar: Rainbow
+        cdict: ts_attr
+        cmin: -30
+        cmax: 30
+        cint: 5
+
+    ts_anom:
+      long_name: TSURF Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] Surface Temperature (`ao`nC)'
+      shaded:
+        expr: anom(e=1)
+        cdict: ts_anom_attr
+        cmin: -3
+        cmax: 3
+        cint: 0.5
+      sigsolid:
+        expr: abs(ttest(e=1))
+      sigdash:
+        expr: abs(ttest(e=1))
+
+    ts_std:
+      long_name: TSURF Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] Surface Temperature (`ao`nC)'
+      shaded:
+        expr: stdc(e=1)
+        cbar: Blues
+        cdict: ts_std_attr
+        cmin: 0
+        cmax: 10
+        cint: 1
+
+    ts_ttest:
+      long_name: TSURF T-test
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[T-test] Surface Temperature (`ao`nC)'
+      shaded:
+        expr: abs(ttest(e=1))
+        cdict:
+        cmin: -2
+        cmax: 2
+        cint: 0.4
+        nsub: 8
+        skip: 8
+      sigsolid:
+        expr: abs(ttest(e=1))
+      sigdash:
+        expr: abs(ttest(e=1))
+
+    ts_diff:
+      long_name: TSURF Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] Surface Temperature (`ao`nC)'
+      shaded:
+        expr: full(e=1)-full.M2NEUT.none(e=1)
+        cdict: ts_anom_attr
+        cmin: -3
+        cmax: 3
+        cint: 0.5
+
+    t2m_full:
+      long_name: T2M
+      levels: [0]
+      layers: [shaded]
+      title: '[Mean] Temperature at 2-meters (`ao`nC)'
+      shaded:
+        expr: full(e=2)-273.15
+        cbar: Rainbow
+        cdict: t2m_attr
+        cmin: -30
+        cmax: 30
+        cint: 5
+
+    t2m_anom:
+      long_name: T2M Anom
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[Anomaly] Temperature at 2-meters (`ao`nC)'
+      shaded:
+        expr: anom(e=2)
+        cdict: t2m_anom_attr
+        cmin: -3
+        cmax: 3
+        cint: 0.5
+      sigsolid:
+        expr: abs(ttest(e=2))
+      sigdash:
+        expr: abs(ttest(e=2))
+
+    t2m_std:
+      long_name: T2M Stdev
+      levels: [0]
+      layers: [shaded]
+      title: '[Std Dev] Temperature at 2-meters (`ao`nC)'
+      shaded:
+        expr: stdc(e=2)
+        cbar: Blues
+        cdict: t2m_std_attr
+        cmin: 0
+        cmax: 10
+        cint: 1
+
+    t2m_ttest:
+      long_name: T2M T-test
+      levels: [0]
+      layers: [shaded, sigsolid, sigdash]
+      title: '[T-test] Temperature at 2-meters (`ao`nC)'
+      shaded:
+        expr: abs(ttest(e=2))
+        cdict:
+        cmin: -2
+        cmax: 2
+        cint: 0.4
+        nsub: 8
+        skip: 8
+      sigsolid:
+        expr: abs(ttest(e=2))
+      sigdash:
+        expr: abs(ttest(e=2))
+
+    t2m_diff:
+      long_name: T2M Difference
+      levels: [0]
+      layers: [shaded]
+      title: '[$model_name minus Neutral] Temperature at 2-meters (`ao`nC)'
+      shaded:
+        expr: full(e=2)-full.M2NEUT.none(e=2)
+        cdict: t2m_anom_attr
+        cmin: -3
+        cmax: 3
+        cint: 0.5
+
+  layer:
+
+    shaded:
+      gxout: shaded
+      cbunits: ''
+      cbar: bwr
+      nsub: 10
+      skip: 10
+
+    contour:
+      gxout: contour
+      clab: masked
+      cthick: 5
+      ccolor: 0 0 0
+      clsize: 0.18
+      contour: 'off'
+
+    sigdash:
+      gxout: contour
+      cint: 1000
+      ccolor: 0 255 0
+      cthick: 11
+      cstyle: 3
+      clevs: 0.883 1.383 1.833
+      clsize: 0.13
+      clthick: 10
+      clab: 'off'
+
+    sigsolid:
+      gxout: contour
+      cint: 1000
+      ccolor: 0 255 0
+      cthick: 11
+      cstyle: 1
+      clevs: 2.262
+      clsize: 0.13
+      clthick: 10
+      clab: 'off'
